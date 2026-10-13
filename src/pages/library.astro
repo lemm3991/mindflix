@@ -598,7 +598,7 @@ const formattedLastScan = new Date(summary.last_scan_at).toLocaleString('pt-BR',
     const initialCourseOverrides = getLocalCourseOverrides();
     applyOverridesToDOM(initialCourseOverrides);
 
-    // Sync in background with Netlify Blobs / server
+    // Sync in background with cloud / server
     syncOverridesFromServer().then(({ courses }) => {
       applyOverridesToDOM(courses);
     });
