@@ -118951,6 +118951,165 @@
           ]
         }
       ]
+    },
+    {
+      "id": "course-imersao-yogue-se",
+      "slug": "imersao-yogue-se",
+      "raw_title": "Imersao Yogue-se",
+      "display_title": "Imersão Yogue-se +Vitalidade — Prem Ras Kaur",
+      "detected_title": "Imersão Yogue-se +Vitalidade",
+      "description": "Imersão prática completa de Kundalini Yoga com Prem Ras Kaur. Práticas voltadas para o despertar da vitalidade, fortalecimento do sistema nervoso e imunológico, expansão respiratória e clareza mental.",
+      "provider": "Prem Ras Kaur",
+      "categories": [
+        "saude-bem-estar",
+        "desenvolvimento-pessoal"
+      ],
+      "detected_categories": [
+        "saude-bem-estar"
+      ],
+      "tags": [
+        "Kundalini Yoga",
+        "Yoga",
+        "Prem Ras Kaur",
+        "Vitalidade",
+        "Respiração",
+        "Meditação",
+        "Saúde e Bem-Estar"
+      ],
+      "detected_tags": [
+        "Yoga",
+        "Vitalidade",
+        "Prem Ras Kaur"
+      ],
+      "relative_path": "outros/Imersao Yogue-se",
+      "modules_count": 1,
+      "lessons_count": 8,
+      "total_duration_seconds": 68336,
+      "total_duration_formatted": "18h 58m",
+      "cover_image": "/covers/cover-imersao-yogue-se.jpg",
+      "is_featured": true,
+      "is_project": false,
+      "is_comece_por_aqui": false,
+      "is_hidden": false,
+      "classification_source": "manual",
+      "source": "outros",
+      "modules": [
+        {
+          "id": "course-imersao-yogue-se-mod-01",
+          "module_id": "course-imersao-yogue-se-mod-01",
+          "title": "Módulo 01 - Gravações da Imersão Vitalidade",
+          "display_title": "Módulo 01 - Gravações da Imersão Vitalidade",
+          "order": 1,
+          "lessons_count": 8,
+          "duration_seconds": 68336,
+          "duration_formatted": "18h 58m",
+          "lessons": [
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-01",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-01",
+              "title": "01 - AULA 1: Despertar da Vitalidade",
+              "display_title": "01 - AULA 1: Despertar da Vitalidade",
+              "order": 1,
+              "duration_seconds": 7689,
+              "duration_formatted": "2h 08m",
+              "video_path": "outros/Imersao Yogue-se/02 - AULA 1.mp4",
+              "relative_path": "outros/Imersao Yogue-se/02 - AULA 1.mp4",
+              "materials": [
+                {
+                  "id": "mat-01-boas-vindas-e-informa-es-da-imers-o-txt",
+                  "title": "01 - Boas vindas e Informações da Imersão",
+                  "type": "txt",
+                  "relative_path": "outros/Imersao Yogue-se/01 - Boas vindas e Informações da Imersão.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-02",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-02",
+              "title": "02 - AULA 2: Expansão Pulmonar e Prana",
+              "display_title": "02 - AULA 2: Expansão Pulmonar e Prana",
+              "order": 2,
+              "duration_seconds": 5679,
+              "duration_formatted": "1h 34m",
+              "video_path": "outros/Imersao Yogue-se/03 - AULA 2.mp4",
+              "relative_path": "outros/Imersao Yogue-se/03 - AULA 2.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-03",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-03",
+              "title": "03 - AULA 3: Fortalecimento do Campo Eletromagnético",
+              "display_title": "03 - AULA 3: Fortalecimento do Campo Eletromagnético",
+              "order": 3,
+              "duration_seconds": 5779,
+              "duration_formatted": "1h 36m",
+              "video_path": "outros/Imersao Yogue-se/04 - AULA 3.mp4",
+              "relative_path": "outros/Imersao Yogue-se/04 - AULA 3.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-04",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-04",
+              "title": "04 - AULA 4: Vencendo Limites e Resistência",
+              "display_title": "04 - AULA 4: Vencendo Limites e Resistência",
+              "order": 4,
+              "duration_seconds": 8328,
+              "duration_formatted": "2h 18m",
+              "video_path": "outros/Imersao Yogue-se/05 - AULA 4.mp4",
+              "relative_path": "outros/Imersao Yogue-se/05 - AULA 4.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-05",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-05",
+              "title": "05 - DIA 5: Chega de Sobreviver",
+              "display_title": "05 - DIA 5: Chega de Sobreviver",
+              "order": 5,
+              "duration_seconds": 12103,
+              "duration_formatted": "3h 21m",
+              "video_path": "outros/Imersao Yogue-se/AULA 5 - Prem Ras Kaur.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 5 - Prem Ras Kaur.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-06",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-06",
+              "title": "AULA 06 - EXTRA - - Prem Ras Kaur",
+              "display_title": "AULA 06 - EXTRA - - Prem Ras Kaur",
+              "order": 6,
+              "duration_seconds": 9739,
+              "duration_formatted": "2h 42m",
+              "video_path": "outros/Imersao Yogue-se/AULA 06 - EXTRA - - Prem Ras Kaur.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 06 - EXTRA - - Prem Ras Kaur.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-07",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-07",
+              "title": "AULA 07 - EXTRA - - Prem Ras Kaur",
+              "display_title": "AULA 07 - EXTRA - - Prem Ras Kaur",
+              "order": 7,
+              "duration_seconds": 8874,
+              "duration_formatted": "2h 27m",
+              "video_path": "outros/Imersao Yogue-se/AULA 07 - EXTRA - - Prem Ras Kaur.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 07 - EXTRA - - Prem Ras Kaur.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-imersao-yogue-se-mod-01-les-08",
+              "lesson_id": "course-imersao-yogue-se-mod-01-les-08",
+              "title": "AULA 08 - Convidado - Prem Ras Kaur",
+              "display_title": "AULA 08 - Convidado - Prem Ras Kaur",
+              "order": 8,
+              "duration_seconds": 10145,
+              "duration_formatted": "2h 49m",
+              "video_path": "outros/Imersao Yogue-se/AULA 08 - Convidado - Prem Ras Kaur.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 08 - Convidado - Prem Ras Kaur.mp4",
+              "materials": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "updated_at": "2026-11-16T22:16:48.925Z"
