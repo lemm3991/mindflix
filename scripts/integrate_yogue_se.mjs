@@ -29,10 +29,21 @@ function formatDuration(sec) {
 console.log('--- Processando Imersão Yogue-se +Vitalidade (Prem Ras Kaur) ---');
 
 const files = fs.readdirSync(yogueDir);
-const vidFiles = files.filter(f => /\.(mp4|mkv|webm)$/i.test(f));
+const vidFiles = files.filter(f => /^AULA\s+\d+\.mp4$/i.test(f));
 const docFiles = files.filter(f => /\.(pdf|txt|docx)$/i.test(f));
 
 vidFiles.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+
+const titlesMap = {
+  'AULA 1.mp4': '01 - AULA 1: Despertar da Vitalidade',
+  'AULA 2.mp4': '02 - AULA 2: Expansão Pulmonar e Prana',
+  'AULA 3.mp4': '03 - AULA 3: Fortalecimento do Campo Eletromagnético',
+  'AULA 4.mp4': '04 - AULA 4: Vencendo Limites e Resistência',
+  'AULA 5.mp4': '05 - AULA 5: Chega de Sobreviver',
+  'AULA 6.mp4': '06 - AULA 6: Aula Extra',
+  'AULA 7.mp4': '07 - AULA 7: Aula Extra',
+  'AULA 8.mp4': '08 - AULA 8: Aula com Convidado Especial'
+};
 
 let totalSec = 0;
 const lessons = [];
@@ -42,14 +53,7 @@ vidFiles.forEach((file, idx) => {
   const dur = getDuration(full);
   totalSec += dur;
   const rel = 'outros/Imersao Yogue-se/' + file;
-
-  let lessonTitle = file.replace(/\.mp4$/i, '');
-  if (file.includes('02 - AULA 1')) lessonTitle = '01 - AULA 1: Despertar da Vitalidade';
-  else if (file.includes('03 - AULA 2')) lessonTitle = '02 - AULA 2: Expansão Pulmonar e Prana';
-  else if (file.includes('04 - AULA 3')) lessonTitle = '03 - AULA 3: Fortalecimento do Campo Eletromagnético';
-  else if (file.includes('05 - AULA 4')) lessonTitle = '04 - AULA 4: Vencendo Limites e Resistência';
-  else if (file.includes('06 - DIA 5') || file.includes('AULA 5')) lessonTitle = '05 - DIA 5: Chega de Sobreviver';
-
+  const lessonTitle = titlesMap[file] || file.replace(/\.mp4$/i, '');
   const lessonId = 'course-imersao-yogue-se-mod-01-les-' + (idx + 1).toString().padStart(2, '0');
 
   durations[lessonId] = dur;

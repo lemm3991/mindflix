@@ -119012,8 +119012,8 @@
               "order": 1,
               "duration_seconds": 7689,
               "duration_formatted": "2h 08m",
-              "video_path": "outros/Imersao Yogue-se/02 - AULA 1.mp4",
-              "relative_path": "outros/Imersao Yogue-se/02 - AULA 1.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 1.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 1.mp4",
               "materials": [
                 {
                   "id": "mat-01-boas-vindas-e-informa-es-da-imers-o-txt",
@@ -119031,8 +119031,8 @@
               "order": 2,
               "duration_seconds": 5679,
               "duration_formatted": "1h 34m",
-              "video_path": "outros/Imersao Yogue-se/03 - AULA 2.mp4",
-              "relative_path": "outros/Imersao Yogue-se/03 - AULA 2.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 2.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 2.mp4",
               "materials": []
             },
             {
@@ -119043,8 +119043,8 @@
               "order": 3,
               "duration_seconds": 5779,
               "duration_formatted": "1h 36m",
-              "video_path": "outros/Imersao Yogue-se/04 - AULA 3.mp4",
-              "relative_path": "outros/Imersao Yogue-se/04 - AULA 3.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 3.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 3.mp4",
               "materials": []
             },
             {
@@ -119055,56 +119055,56 @@
               "order": 4,
               "duration_seconds": 8328,
               "duration_formatted": "2h 18m",
-              "video_path": "outros/Imersao Yogue-se/05 - AULA 4.mp4",
-              "relative_path": "outros/Imersao Yogue-se/05 - AULA 4.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 4.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 4.mp4",
               "materials": []
             },
             {
               "id": "course-imersao-yogue-se-mod-01-les-05",
               "lesson_id": "course-imersao-yogue-se-mod-01-les-05",
-              "title": "05 - DIA 5: Chega de Sobreviver",
-              "display_title": "05 - DIA 5: Chega de Sobreviver",
+              "title": "05 - AULA 5: Chega de Sobreviver",
+              "display_title": "05 - AULA 5: Chega de Sobreviver",
               "order": 5,
               "duration_seconds": 12103,
               "duration_formatted": "3h 21m",
-              "video_path": "outros/Imersao Yogue-se/AULA 5 - Prem Ras Kaur.mp4",
-              "relative_path": "outros/Imersao Yogue-se/AULA 5 - Prem Ras Kaur.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 5.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 5.mp4",
               "materials": []
             },
             {
               "id": "course-imersao-yogue-se-mod-01-les-06",
               "lesson_id": "course-imersao-yogue-se-mod-01-les-06",
-              "title": "AULA 06 - EXTRA - - Prem Ras Kaur",
-              "display_title": "AULA 06 - EXTRA - - Prem Ras Kaur",
+              "title": "06 - AULA 6: Aula Extra",
+              "display_title": "06 - AULA 6: Aula Extra",
               "order": 6,
               "duration_seconds": 9739,
               "duration_formatted": "2h 42m",
-              "video_path": "outros/Imersao Yogue-se/AULA 06 - EXTRA - - Prem Ras Kaur.mp4",
-              "relative_path": "outros/Imersao Yogue-se/AULA 06 - EXTRA - - Prem Ras Kaur.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 6.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 6.mp4",
               "materials": []
             },
             {
               "id": "course-imersao-yogue-se-mod-01-les-07",
               "lesson_id": "course-imersao-yogue-se-mod-01-les-07",
-              "title": "AULA 07 - EXTRA - - Prem Ras Kaur",
-              "display_title": "AULA 07 - EXTRA - - Prem Ras Kaur",
+              "title": "07 - AULA 7: Aula Extra",
+              "display_title": "07 - AULA 7: Aula Extra",
               "order": 7,
               "duration_seconds": 8874,
               "duration_formatted": "2h 27m",
-              "video_path": "outros/Imersao Yogue-se/AULA 07 - EXTRA - - Prem Ras Kaur.mp4",
-              "relative_path": "outros/Imersao Yogue-se/AULA 07 - EXTRA - - Prem Ras Kaur.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 7.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 7.mp4",
               "materials": []
             },
             {
               "id": "course-imersao-yogue-se-mod-01-les-08",
               "lesson_id": "course-imersao-yogue-se-mod-01-les-08",
-              "title": "AULA 08 - Convidado - Prem Ras Kaur",
-              "display_title": "AULA 08 - Convidado - Prem Ras Kaur",
+              "title": "08 - AULA 8: Aula com Convidado Especial",
+              "display_title": "08 - AULA 8: Aula com Convidado Especial",
               "order": 8,
               "duration_seconds": 10145,
               "duration_formatted": "2h 49m",
-              "video_path": "outros/Imersao Yogue-se/AULA 08 - Convidado - Prem Ras Kaur.mp4",
-              "relative_path": "outros/Imersao Yogue-se/AULA 08 - Convidado - Prem Ras Kaur.mp4",
+              "video_path": "outros/Imersao Yogue-se/AULA 8.mp4",
+              "relative_path": "outros/Imersao Yogue-se/AULA 8.mp4",
               "materials": []
             }
           ]
