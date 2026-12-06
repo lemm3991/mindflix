@@ -76,7 +76,7 @@
       "description": "Curso prático sobre 01 - Comece por aqui, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -112,7 +112,7 @@
       "description": "Curso prático sobre 02 - Criando sua Influencer de IA do ZERO, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -146,7 +146,7 @@
       "description": "Curso prático sobre 03 - Seedance - O modelo de IA do REALISMO, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -180,7 +180,7 @@
       "description": "Curso prático sobre 04 - Flow e Google Gemini, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -214,7 +214,7 @@
       "description": "Curso prático sobre 05 - IA's gratuitas - Creditos gratis, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -248,7 +248,7 @@
       "description": "Curso prático sobre 06 - Vídeos de Arquitetura - Construções, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -284,7 +284,7 @@
       "description": "Curso prático sobre 07 - Morphix - A melhor plataforma paga do momento (É a que eu uso), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -320,7 +320,7 @@
       "description": "Curso prático sobre 08 - Criando com o Higgsfield (Ferramenta paga), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -354,7 +354,7 @@
       "description": "Curso prático sobre 09 - Criando com o Magnific, antigo Freepik (Ferramenta paga), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -388,7 +388,7 @@
       "description": "Curso prático sobre 10 - Eleven Labs - Ferramenta para Locução profissional (Ferramenta paga), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -424,7 +424,7 @@
       "description": "Curso prático sobre 11 - Claude Code, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -458,7 +458,7 @@
       "description": "Curso prático sobre 12 - Bônus Conceitos Virais (Meus projetos, sempre em atualização), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "projetos"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "projetos"
@@ -494,7 +494,7 @@
       "description": "Curso prático sobre 13 - Edição e Finalização com o CapCut (GRÁTIS), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -530,7 +530,7 @@
       "description": "Curso prático sobre 14 - ComfyUI (A melhor IA GRÁTIS), ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -564,8 +564,8 @@
       "description": "Curso prático sobre 15 - Como vender seu primeiro projeto com IA, ministrado por AI LAB. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "AI LAB",
       "categories": [
-        "projetos",
-        "ia"
+        "agentes-automacao",
+        "ia-llms"
       ],
       "detected_categories": [
         "projetos",
@@ -21118,8 +21118,8 @@
       "description": "Curso prático sobre Python para Dados, ministrado por Asimov Academy. Contém 1 módulos e 39 aulas (2h 22m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience",
-        "python"
+        "dados-ml",
+        "programacao-python"
       ],
       "detected_categories": [
         "dados-datascience",
@@ -21595,7 +21595,7 @@
       "description": "Curso prático sobre Fonte de dados, ministrado por Asimov Academy. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience"
+        "dados-ml"
       ],
       "detected_categories": [
         "dados-datascience"
@@ -21866,8 +21866,8 @@
       "description": "Curso prático sobre Comece por aqui - Aplicações IA com Python, ministrado por Asimov Academy. Contém 1 módulos e 2 aulas (0h 06m).",
       "provider": "Asimov Academy",
       "categories": [
-        "ia",
-        "python"
+        "ia-llms",
+        "programacao-python"
       ],
       "detected_categories": [
         "ia",
@@ -23081,7 +23081,7 @@
       "description": "Curso prático sobre Hermes Agent, ministrado por Asimov Academy. Contém 1 módulos e 7 aulas (1h 04m).",
       "provider": "Asimov Academy",
       "categories": [
-        "automacao-agentes"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "automacao-agentes"
@@ -32438,7 +32438,7 @@
       "description": "Curso prático sobre [Projeto] Auto Retoucher, ministrado por Asimov Academy. Contém 1 módulos e 9 aulas (1h 10m).",
       "provider": "Asimov Academy",
       "categories": [
-        "projetos"
+        "design-artes"
       ],
       "detected_categories": [
         "projetos"
@@ -32944,8 +32944,7 @@
       "description": "Curso prático sobre [Projeto] UGC Factory - Vídeos UGC não n8n, ministrado por Asimov Academy. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Asimov Academy",
       "categories": [
-        "projetos",
-        "automacao-agentes"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "projetos",
@@ -32980,9 +32979,8 @@
       "description": "Curso prático sobre [Projeto] IA para FAQ — Atendimento automático não WhatsApp, ministrado por Asimov Academy. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Asimov Academy",
       "categories": [
-        "projetos",
-        "ia",
-        "automacao-agentes"
+        "agentes-automacao",
+        "ia-llms"
       ],
       "detected_categories": [
         "projetos",
@@ -50164,8 +50162,8 @@
       "description": "Curso prático sobre especialização no CODE, ministrado por Hashtag Treinamentos. Contém 5 módulos e 251 aulas (12h 58m).",
       "provider": "Hashtag Treinamentos",
       "categories": [
-        "ia",
-        "formacoes-trilhas"
+        "ia-llms",
+        "agentes-automacao"
       ],
       "detected_categories": [
         "ia",
@@ -70424,7 +70422,7 @@
       "description": "Curso prático sobre Trilha NoCode com Inteligência Artificial, ministrado por Hashtag Treinamentos. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Hashtag Treinamentos",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -71377,9 +71375,7 @@
       "detected_title": "Carros de Leilão — Expert 2023",
       "description": "Curso prático sobre Carros de Leilão — Expert 2023, ministrado por Michael Alves Faria. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Michael Alves Faria",
-      "categories": [
-        "negocios"
-      ],
+      "categories": [],
       "detected_categories": [
         "ia",
         "trading"
@@ -71415,7 +71411,7 @@
       "description": "Curso prático sobre Fit da Nutri — 10 Marmitas Fit e Funcionais, ministrado por Fit da Nutri. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Fit da Nutri",
       "categories": [
-        "saude-lifestyle"
+        "saude-bem-estar"
       ],
       "detected_categories": [
         "saude-lifestyle"
@@ -73460,7 +73456,7 @@
       "description": "Curso prático sobre Massagem Anti-Stress — Método Thiago Nishida, ministrado por Thiago Nishida. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Thiago Nishida",
       "categories": [
-        "saude-lifestyle"
+        "saude-bem-estar"
       ],
       "detected_categories": [
         "ia",
@@ -78821,7 +78817,7 @@
       "description": "Curso prático sobre Practitioner em PNL — Otavio Castanho, ministrado por Otavio Castanho. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "Otavio Castanho",
       "categories": [
-        "desenvolvimento-pessoal"
+        "carreira-pessoal"
       ],
       "detected_categories": [
         "desenvolvimento-pessoal"
@@ -80959,8 +80955,8 @@
       "description": "Curso prático sobre Ciclo 1 - Carreira Tech Despertar, ministrado por SCTEC. Contém 1 módulos e 3 aulas (1h 48m).",
       "provider": "SCTEC",
       "categories": [
-        "desenvolvimento-pessoal",
-        "programacao-dev"
+        "carreira-pessoal",
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev",
@@ -81042,7 +81038,7 @@
       "description": "Curso prático sobre Ciclo 2 - Trilha Rápida de IA, ministrado por SCTEC. Contém 1 módulos e 5 aulas (2h 04m).",
       "provider": "SCTEC",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -81283,7 +81279,7 @@
       "description": "Curso prático sobre Introdução à Inteligência Artificial, ministrado por SCTEC. Contém 4 módulos e 25 aulas (3h 08m).",
       "provider": "SCTEC",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -81637,7 +81633,7 @@
       "description": "Curso prático sobre Introdução ao Data Science, ministrado por SCTEC. Contém 3 módulos e 30 aulas (5h 19m).",
       "provider": "SCTEC",
       "categories": [
-        "dados-datascience"
+        "dados-ml"
       ],
       "detected_categories": [
         "dados-datascience"
@@ -82035,7 +82031,7 @@
       "description": "Curso prático sobre Módulo 01 - Módulo 1 Introdução À Front End, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82071,7 +82067,7 @@
       "description": "Curso prático sobre Módulo 01 - Seja Bem Vindo Ao Sctec E Ia Na Prática, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -82105,7 +82101,7 @@
       "description": "Curso prático sobre Módulo 01 - Seja Bem-vindo ao “ Carreira Tech”, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82141,7 +82137,7 @@
       "description": "Curso prático sobre Módulo 01 - Seja Bem-vindo(a) ao “Carreira Tech”, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82177,7 +82173,7 @@
       "description": "Curso prático sobre Módulo 02 - Conteúdo Do Curso, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82213,7 +82209,7 @@
       "description": "Curso prático sobre Módulo 02 - Módulo 1 Introdução E Conceitos De Ia, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -82247,8 +82243,8 @@
       "description": "Curso prático sobre Módulo 02 - Módulo 1 Introdução E Python Para Dados, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "dados-datascience",
-        "python"
+        "dados-ml",
+        "programacao-python"
       ],
       "detected_categories": [
         "dados-datascience",
@@ -82319,7 +82315,7 @@
       "description": "Curso prático sobre Módulo 03 - Módulo 2 Coleta, Visualização E Deploy, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82355,7 +82351,7 @@
       "description": "Curso prático sobre Módulo 03 - Módulo 2 Python E Aed, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "python"
+        "programacao-python"
       ],
       "detected_categories": [
         "python"
@@ -82389,7 +82385,7 @@
       "description": "Curso prático sobre Módulo 04 - Módulo 3 Criação De Modelos, ministrado por SCTEC. Contém 0 módulos e 0 aulas (0h 00m).",
       "provider": "SCTEC",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -82423,8 +82419,7 @@
       "description": "Curso prático sobre Programação Front-End e Back-End, ministrado por SCTEC. Contém 3 módulos e 44 aulas (2h 44m).",
       "provider": "SCTEC",
       "categories": [
-        "web-vibe-coding",
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -82978,7 +82973,7 @@
       "description": "Curso sobre Asimov Skills, ministrado por Asimov Academy. Contém 11 módulos e 184 aulas (23h 32m) hospedado no Google Drive.",
       "provider": "Asimov Academy",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -83016,7 +83011,7 @@
       "description": "Curso sobre Cursos, ministrado por Asimov Academy. Contém 75 módulos e 1210 aulas (166h 59m) hospedado no Google Drive.",
       "provider": "Asimov Academy",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -83054,7 +83049,7 @@
       "description": "Curso sobre Projetos, ministrado por Asimov Academy. Contém 66 módulos e 383 aulas (71h 05m) hospedado no Google Drive.",
       "provider": "Asimov Academy",
       "categories": [
-        "projetos"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "projetos"
@@ -83092,7 +83087,7 @@
       "description": "Curso sobre Soft Skills, ministrado por Hashtag Treinamentos. Contém 5 módulos e 143 aulas (25h 37m) hospedado no Google Drive.",
       "provider": "Hashtag Treinamentos",
       "categories": [
-        "desenvolvimento-pessoal"
+        "carreira-pessoal"
       ],
       "detected_categories": [
         "desenvolvimento-pessoal"
@@ -83128,7 +83123,7 @@
       "description": "Curso sobre AI LAB, ministrado por AI LAB. Contém 1 módulos e 75 aulas (11h 49m) hospedado no Google Drive.",
       "provider": "AI LAB",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -83166,7 +83161,7 @@
       "description": "Curso sobre Hashtag, ministrado por Hashtag Treinamentos. Contém 7 módulos e 1215 aulas (208h 25m) hospedado no Google Drive.",
       "provider": "Hashtag Treinamentos",
       "categories": [
-        "programacao-dev"
+        "web-apps"
       ],
       "detected_categories": [
         "programacao-dev"
@@ -83204,7 +83199,7 @@
       "description": "Curso prático sobre Marmitas Fit Congeladas — Prática e Sabor, ministrado por Especialista Mindflix. Contém 28 módulos e 97 aulas (14h 41m).",
       "provider": "Especialista Mindflix",
       "categories": [
-        "saude-lifestyle"
+        "saude-bem-estar"
       ],
       "detected_categories": [
         "saude-lifestyle"
@@ -84641,8 +84636,8 @@
       "description": "Curso prático sobre Agentes com GPT, ministrado por Asimov Academy. Contém 6 módulos e 29 aulas (1h 27m).",
       "provider": "Asimov Academy",
       "categories": [
-        "automacao-agentes",
-        "ia"
+        "agentes-automacao",
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -85067,8 +85062,8 @@
       "description": "Curso prático sobre Análise de Dados com IA, ministrado por Asimov Academy. Contém 5 módulos e 36 aulas (2h 18m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience",
-        "ia"
+        "dados-ml",
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -85557,8 +85552,8 @@
       "description": "Curso prático sobre Análise de Dados com Python, ministrado por Asimov Academy. Contém 12 módulos e 190 aulas (11h 05m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience",
-        "python"
+        "dados-ml",
+        "programacao-python"
       ],
       "detected_categories": [
         "dados-datascience",
@@ -87818,8 +87813,8 @@
       "description": "Curso prático sobre Aplicações de IA com Python, ministrado por Asimov Academy. Contém 15 módulos e 182 aulas (11h 17m).",
       "provider": "Asimov Academy",
       "categories": [
-        "python",
-        "ia"
+        "programacao-python",
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -90026,8 +90021,8 @@
       "description": "Curso prático sobre Construindo Sites Profissionais com IA, ministrado por Asimov Academy. Contém 12 módulos e 150 aulas (8h 23m).",
       "provider": "Asimov Academy",
       "categories": [
-        "web-vibe-coding",
-        "ia"
+        "web-apps",
+        "ia-llms"
       ],
       "detected_categories": [
         "ia",
@@ -91847,7 +91842,7 @@
       "description": "Curso prático sobre Criando Agentes de Atendimento no n8n, ministrado por Asimov Academy. Contém 16 módulos e 86 aulas (4h 34m).",
       "provider": "Asimov Academy",
       "categories": [
-        "automacao-agentes"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "ia",
@@ -93011,7 +93006,7 @@
       "description": "Curso prático sobre Criando Agentes Pessoais com Hermes Agent, ministrado por Asimov Academy. Contém 4 módulos e 19 aulas (1h 10m).",
       "provider": "Asimov Academy",
       "categories": [
-        "automacao-agentes"
+        "agentes-automacao"
       ],
       "detected_categories": [
         "ia",
@@ -93304,8 +93299,8 @@
       "description": "Curso prático sobre Dashboards Interativos com Python, ministrado por Asimov Academy. Contém 24 módulos e 256 aulas (13h 16m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience",
-        "python"
+        "dados-ml",
+        "programacao-python"
       ],
       "detected_categories": [
         "dados-datascience",
@@ -96423,7 +96418,7 @@
       "description": "Curso prático sobre Data Science e Machine Learning, ministrado por Asimov Academy. Contém 14 módulos e 239 aulas (12h 26m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience"
+        "dados-ml"
       ],
       "detected_categories": [
         "dados-datascience"
@@ -99245,7 +99240,7 @@
       "description": "Curso prático sobre Dominando o Ecossistema Claude, ministrado por Asimov Academy. Contém 13 módulos e 57 aulas (3h 02m).",
       "provider": "Asimov Academy",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -100052,7 +100047,7 @@
       "description": "Curso prático sobre Dominando OpenClaw, ministrado por Asimov Academy. Contém 3 módulos e 27 aulas (1h 27m).",
       "provider": "Asimov Academy",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -100422,8 +100417,8 @@
       "provider": "Asimov Academy",
       "categories": [
         "backend-infra",
-        "dados-datascience",
-        "python"
+        "dados-ml",
+        "programacao-python"
       ],
       "detected_categories": [
         "ia",
@@ -103181,7 +103176,7 @@
       "description": "Curso prático sobre Ferramentas de IA para Desenvolvedores, ministrado por Asimov Academy. Contém 9 módulos e 108 aulas (6h 33m).",
       "provider": "Asimov Academy",
       "categories": [
-        "ia"
+        "ia-llms"
       ],
       "detected_categories": [
         "ia"
@@ -104506,7 +104501,7 @@
       "provider": "Asimov Academy",
       "categories": [
         "backend-infra",
-        "python"
+        "programacao-python"
       ],
       "detected_categories": [
         "dados-datascience",
@@ -105710,7 +105705,7 @@
       "description": "Curso prático sobre Integrando Python e Excel, ministrado por Asimov Academy. Contém 9 módulos e 91 aulas (4h 43m).",
       "provider": "Asimov Academy",
       "categories": [
-        "python"
+        "programacao-python"
       ],
       "detected_categories": [
         "python"
@@ -106849,9 +106844,9 @@
       "description": "Curso prático sobre Web Apps de Dados com Python, ministrado por Asimov Academy. Contém 20 módulos e 194 aulas (10h 26m).",
       "provider": "Asimov Academy",
       "categories": [
-        "dados-datascience",
-        "python",
-        "web-vibe-coding"
+        "dados-ml",
+        "programacao-python",
+        "web-apps"
       ],
       "detected_categories": [
         "web-vibe-coding",
@@ -109390,8 +109385,8 @@
       "description": "Curso de Formação Artista AI integrante do ecossistema AI LAB.",
       "provider": "AI LAB",
       "categories": [
-        "ia",
-        "formacoes-trilhas"
+        "ia-llms",
+        "design-artes"
       ],
       "tags": [
         "AI LAB",
@@ -110912,8 +110907,8 @@
       "description": "Curso de Apresentação integrante do ecossistema AI LAB.",
       "provider": "AI LAB",
       "categories": [
-        "ia",
-        "formacoes-trilhas"
+        "ia-llms",
+        "agentes-automacao"
       ],
       "tags": [
         "AI LAB",
@@ -110961,8 +110956,8 @@
       "description": "Curso de Bônus - Exclusivo integrante do ecossistema AI LAB.",
       "provider": "AI LAB",
       "categories": [
-        "ia",
-        "formacoes-trilhas"
+        "ia-llms",
+        "agentes-automacao"
       ],
       "tags": [
         "AI LAB",
@@ -118046,7 +118041,7 @@
       "description": "Jornada profunda de autoconhecimento e transformação emocional com Evelyn Roos. Compreenda e cure as 5 feridas emocionais fundamentais: rejeição, abandono, injustiça, traição e humilhação.",
       "provider": "Evelyn Roos",
       "categories": [
-        "desenvolvimento-pessoal",
+        "carreira-pessoal",
         "saude-bem-estar"
       ],
       "detected_categories": [
@@ -118163,8 +118158,8 @@
       "description": "Curso clássico de educação financeira e investimentos ministrado por Bruno Perini. Aborda mentalidade para o sucesso, criação de metas, orçamento pessoal, eliminação de dívidas e primeiros passos na jornada da independência financeira.",
       "provider": "Bruno Perini",
       "categories": [
-        "financas-investimentos",
-        "desenvolvimento-pessoal"
+        "negocios-financas",
+        "carreira-pessoal"
       ],
       "detected_categories": [
         "financas-investimentos"
@@ -118962,7 +118957,7 @@
       "provider": "Prem Ras Kaur",
       "categories": [
         "saude-bem-estar",
-        "desenvolvimento-pessoal"
+        "carreira-pessoal"
       ],
       "detected_categories": [
         "saude-bem-estar"
@@ -119105,6 +119100,1384 @@
               "duration_formatted": "2h 49m",
               "video_path": "outros/Imersao Yogue-se/AULA 8.mp4",
               "relative_path": "outros/Imersao Yogue-se/AULA 8.mp4",
+              "materials": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course-ia-land",
+      "slug": "ia-land",
+      "raw_title": "IA-LAND",
+      "display_title": "IA-LAND — Landing Pages de Alta Conversão com IA",
+      "detected_title": "IA-LAND",
+      "description": "Método completo para criar landing pages de alta conversão com Inteligência Artificial: engenharia reversa da oferta, blueprint estrutural no Lovable, direção visual, prompts e construção guiada seção por seção.",
+      "provider": "AI LAB",
+      "categories": [
+        "ia-llms",
+        "web-apps",
+        "design-artes"
+      ],
+      "detected_categories": [
+        "ia-llms",
+        "web-apps",
+        "design-artes"
+      ],
+      "tags": [
+        "IA-LAND",
+        "Landing Page",
+        "Conversão",
+        "Lovable",
+        "Copywriting",
+        "Design Visual",
+        "AI LAB",
+        "Web Design"
+      ],
+      "detected_tags": [
+        "Landing Page",
+        "IA",
+        "Web Design"
+      ],
+      "relative_path": "AI LAB/IA-LAND",
+      "modules_count": 5,
+      "lessons_count": 28,
+      "total_duration_seconds": 29220,
+      "total_duration_formatted": "8h 07m",
+      "cover_image": "/covers/cover-ia-land.jpg",
+      "is_featured": true,
+      "is_project": false,
+      "is_comece_por_aqui": false,
+      "is_hidden": false,
+      "classification_source": "manual",
+      "source": "ailab",
+      "modules": [
+        {
+          "id": "course-ia-land-mod-01",
+          "module_id": "course-ia-land-mod-01",
+          "title": "Módulo 01 - Boas-Vindas e Visão Geral",
+          "display_title": "Módulo 01 - Boas-Vindas e Visão Geral",
+          "order": 1,
+          "lessons_count": 2,
+          "duration_seconds": 427,
+          "duration_formatted": "0h 07m",
+          "lessons": [
+            {
+              "id": "course-ia-land-mod-01-les-01",
+              "lesson_id": "course-ia-land-mod-01-les-01",
+              "title": "01 - O que voce vai encontrar + suporte e grupo de alunos",
+              "display_title": "01 - O que voce vai encontrar + suporte e grupo de alunos",
+              "order": 1,
+              "duration_seconds": 199,
+              "duration_formatted": "0h 03m",
+              "video_path": "AI LAB/IA-LAND/01 - BOAS VINDAS (nao pule)/01 - O que voce vai encontrar + suporte e grupo de alunos.mp4",
+              "relative_path": "AI LAB/IA-LAND/01 - BOAS VINDAS (nao pule)/01 - O que voce vai encontrar + suporte e grupo de alunos.mp4",
+              "materials": [
+                {
+                  "id": "mat-suporte-e-grupo-alunos-txt",
+                  "title": "SUPORTE_E_GRUPO_ALUNOS",
+                  "type": "txt",
+                  "relative_path": "AI LAB/IA-LAND/01 - BOAS VINDAS (nao pule)/SUPORTE_E_GRUPO_ALUNOS.txt"
+                },
+                {
+                  "id": "mat-links-aulas-txt",
+                  "title": "LINKS_AULAS",
+                  "type": "txt",
+                  "relative_path": "AI LAB/IA-LAND/LINKS_AULAS.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-01-les-02",
+              "lesson_id": "course-ia-land-mod-01-les-02",
+              "title": "02 - Precisa pagar IA",
+              "display_title": "02 - Precisa pagar IA",
+              "order": 2,
+              "duration_seconds": 228,
+              "duration_formatted": "0h 03m",
+              "video_path": "AI LAB/IA-LAND/01 - BOAS VINDAS (nao pule)/02 - Precisa pagar IA.mp4",
+              "relative_path": "AI LAB/IA-LAND/01 - BOAS VINDAS (nao pule)/02 - Precisa pagar IA.mp4",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "course-ia-land-mod-02",
+          "module_id": "course-ia-land-mod-02",
+          "title": "Módulo 02 - A Engenharia Reversa da Conversão",
+          "display_title": "Módulo 02 - A Engenharia Reversa da Conversão",
+          "order": 2,
+          "lessons_count": 8,
+          "duration_seconds": 6217,
+          "duration_formatted": "1h 43m",
+          "lessons": [
+            {
+              "id": "course-ia-land-mod-02-les-01",
+              "lesson_id": "course-ia-land-mod-02-les-01",
+              "title": "01 - O que faz uma landing converter",
+              "display_title": "01 - O que faz uma landing converter",
+              "order": 1,
+              "duration_seconds": 386,
+              "duration_formatted": "0h 06m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/01 - O que faz uma landing converter.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/01 - O que faz uma landing converter.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-02-les-02",
+              "lesson_id": "course-ia-land-mod-02-les-02",
+              "title": "02 - O coracao do metodo",
+              "display_title": "02 - O coracao do metodo",
+              "order": 2,
+              "duration_seconds": 255,
+              "duration_formatted": "0h 04m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/02 - O coracao do metodo.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/02 - O coracao do metodo.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-02-les-03",
+              "lesson_id": "course-ia-land-mod-02-les-03",
+              "title": "03 - Alimentando a IA com o negocio",
+              "display_title": "03 - Alimentando a IA com o negocio",
+              "order": 3,
+              "duration_seconds": 889,
+              "duration_formatted": "0h 14m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/03 - Alimentando a IA com o negocio.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/03 - Alimentando a IA com o negocio.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompt-aula-2-3-docx",
+                  "title": "PROMPT_AULA_2.3",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPT_AULA_2.3.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-02-les-04",
+              "lesson_id": "course-ia-land-mod-02-les-04",
+              "title": "04 - Mapeando o publico",
+              "display_title": "04 - Mapeando o publico",
+              "order": 4,
+              "duration_seconds": 979,
+              "duration_formatted": "0h 16m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/04 - Mapeando o publico.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/04 - Mapeando o publico.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-2-4-docx",
+                  "title": "PROMPTS_AULA_2.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPTS_AULA_2.4.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-2-4-docx",
+                  "title": "Roteiro_Aula_2.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/Roteiro_Aula_2.4.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-02-les-05",
+              "lesson_id": "course-ia-land-mod-02-les-05",
+              "title": "05 - Extraindo dores, desejos e objecoes",
+              "display_title": "05 - Extraindo dores, desejos e objecoes",
+              "order": 5,
+              "duration_seconds": 665,
+              "duration_formatted": "0h 11m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/05 - Extraindo dores, desejos e objecoes.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/05 - Extraindo dores, desejos e objecoes.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-2-5-docx",
+                  "title": "PROMPTS_AULA_2.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPTS_AULA_2.5.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-2-5-docx",
+                  "title": "Roteiro_Aula_2.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/Roteiro_Aula_2.5.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-02-les-06",
+              "lesson_id": "course-ia-land-mod-02-les-06",
+              "title": "06 - Modulacao da oferta",
+              "display_title": "06 - Modulacao da oferta",
+              "order": 6,
+              "duration_seconds": 1129,
+              "duration_formatted": "0h 18m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/06 - Modulacao da oferta.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/06 - Modulacao da oferta.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-2-6-docx",
+                  "title": "PROMPTS_AULA_2.6",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPTS_AULA_2.6.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-2-6-docx",
+                  "title": "Roteiro_Aula_2.6",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/Roteiro_Aula_2.6.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-02-les-07",
+              "lesson_id": "course-ia-land-mod-02-les-07",
+              "title": "07 - Criando o Mecanismo Unico",
+              "display_title": "07 - Criando o Mecanismo Unico",
+              "order": 7,
+              "duration_seconds": 1408,
+              "duration_formatted": "0h 23m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/07 - Criando o Mecanismo Unico.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/07 - Criando o Mecanismo Unico.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-2-7-docx",
+                  "title": "PROMPTS_AULA_2.7",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPTS_AULA_2.7.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-2-7-docx",
+                  "title": "Roteiro_Aula_2.7",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/Roteiro_Aula_2.7.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-02-les-08",
+              "lesson_id": "course-ia-land-mod-02-les-08",
+              "title": "08 - Criando o Dossie de Conversao",
+              "display_title": "08 - Criando o Dossie de Conversao",
+              "order": 8,
+              "duration_seconds": 506,
+              "duration_formatted": "0h 08m",
+              "video_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/08 - Criando o Dossie de Conversao.mp4",
+              "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/08 - Criando o Dossie de Conversao.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-2-8-docx",
+                  "title": "PROMPTS_AULA_2.8",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/PROMPTS_AULA_2.8.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-2-8-docx",
+                  "title": "Roteiro_Aula_2.8",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/02 - A ENGENHARIA REVERSA DA CONVERSAO/Roteiro_Aula_2.8.docx"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "course-ia-land-mod-03",
+          "module_id": "course-ia-land-mod-03",
+          "title": "Módulo 03 - Blueprint LAND-IA",
+          "display_title": "Módulo 03 - Blueprint LAND-IA",
+          "order": 3,
+          "lessons_count": 6,
+          "duration_seconds": 4293,
+          "duration_formatted": "1h 11m",
+          "lessons": [
+            {
+              "id": "course-ia-land-mod-03-les-01",
+              "lesson_id": "course-ia-land-mod-03-les-01",
+              "title": "01 - Uma landing page e uma conversa",
+              "display_title": "01 - Uma landing page e uma conversa",
+              "order": 1,
+              "duration_seconds": 668,
+              "duration_formatted": "0h 11m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/01 - Uma landing page e uma conversa.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/01 - Uma landing page e uma conversa.mp4",
+              "materials": [
+                {
+                  "id": "mat-roteiro-aula-3-1-docx",
+                  "title": "Roteiro_Aula_3.1",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.1.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-03-les-02",
+              "lesson_id": "course-ia-land-mod-03-les-02",
+              "title": "02 - O arsenal de secoes de uma landing page",
+              "display_title": "02 - O arsenal de secoes de uma landing page",
+              "order": 2,
+              "duration_seconds": 1221,
+              "duration_formatted": "0h 20m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/02 - O arsenal de secoes de uma landing page.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/02 - O arsenal de secoes de uma landing page.mp4",
+              "materials": [
+                {
+                  "id": "mat-roteiro-aula-3-2-docx",
+                  "title": "Roteiro_Aula_3.2",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.2.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-03-les-03",
+              "lesson_id": "course-ia-land-mod-03-les-03",
+              "title": "03 - Escolhendo as secoes e arquitetando os CTAs",
+              "display_title": "03 - Escolhendo as secoes e arquitetando os CTAs",
+              "order": 3,
+              "duration_seconds": 872,
+              "duration_formatted": "0h 14m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/03 - Escolhendo as secoes e arquitetando os CTAs.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/03 - Escolhendo as secoes e arquitetando os CTAs.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-3-3-docx",
+                  "title": "PROMPTS_AULA_3.3",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/PROMPTS_AULA_3.3.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-3-3-docx",
+                  "title": "Roteiro_Aula_3.3",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.3.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-03-les-04",
+              "lesson_id": "course-ia-land-mod-03-les-04",
+              "title": "04 - Criando a Copy estrutural",
+              "display_title": "04 - Criando a Copy estrutural",
+              "order": 4,
+              "duration_seconds": 735,
+              "duration_formatted": "0h 12m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/04 - Criando a Copy estrutural.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/04 - Criando a Copy estrutural.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-3-4-docx",
+                  "title": "PROMPTS_AULA_3.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/PROMPTS_AULA_3.4.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-3-4-docx",
+                  "title": "Roteiro_Aula_3.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.4.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-03-les-05",
+              "lesson_id": "course-ia-land-mod-03-les-05",
+              "title": "05 - Gerando o Blueprint",
+              "display_title": "05 - Gerando o Blueprint",
+              "order": 5,
+              "duration_seconds": 256,
+              "duration_formatted": "0h 04m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/05 - Gerando o Blueprint.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/05 - Gerando o Blueprint.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-3-5-docx",
+                  "title": "PROMPTS_AULA_3.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/PROMPTS_AULA_3.5.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-3-5-docx",
+                  "title": "Roteiro_Aula_3.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.5.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-03-les-06",
+              "lesson_id": "course-ia-land-mod-03-les-06",
+              "title": "06 - Criando o esqueleto no Lovable",
+              "display_title": "06 - Criando o esqueleto no Lovable",
+              "order": 6,
+              "duration_seconds": 541,
+              "duration_formatted": "0h 09m",
+              "video_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/06 - Criando o esqueleto no Lovable.mp4",
+              "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/06 - Criando o esqueleto no Lovable.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-3-6-docx",
+                  "title": "PROMPTS_AULA_3.6",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/PROMPTS_AULA_3.6.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-3-6-docx",
+                  "title": "Roteiro_Aula_3.6",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/03 - Blueprint LAND-IA/Roteiro_Aula_3.6.docx"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "course-ia-land-mod-04",
+          "module_id": "course-ia-land-mod-04",
+          "title": "Módulo 04 - Direção Visual LAND-IA",
+          "display_title": "Módulo 04 - Direção Visual LAND-IA",
+          "order": 4,
+          "lessons_count": 6,
+          "duration_seconds": 7416,
+          "duration_formatted": "2h 03m",
+          "lessons": [
+            {
+              "id": "course-ia-land-mod-04-les-01",
+              "lesson_id": "course-ia-land-mod-04-les-01",
+              "title": "01 - Minerando Referencias Extraordinarias",
+              "display_title": "01 - Minerando Referencias Extraordinarias",
+              "order": 1,
+              "duration_seconds": 1762,
+              "duration_formatted": "0h 29m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/01 - Minerando Referencias Extraordinarias.mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/01 - Minerando Referencias Extraordinarias.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-4-1-2-docx",
+                  "title": "PROMPTS_AULA_4.1.2",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/PROMPTS_AULA_4.1.2.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-4-1-docx",
+                  "title": "Roteiro_Aula_4.1",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/Roteiro_Aula_4.1.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-04-les-02",
+              "lesson_id": "course-ia-land-mod-04-les-02",
+              "title": "02 - Minerando Referencias Extraordinarias (parte 2)",
+              "display_title": "02 - Minerando Referencias Extraordinarias (parte 2)",
+              "order": 2,
+              "duration_seconds": 1359,
+              "duration_formatted": "0h 22m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/02 - Minerando Referencias Extraordinarias (parte 2).mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/02 - Minerando Referencias Extraordinarias (parte 2).mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-4-2-docx",
+                  "title": "PROMPTS_AULA_4.2",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/PROMPTS_AULA_4.2.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-4-2-docx",
+                  "title": "Roteiro_Aula_4.2",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/Roteiro_Aula_4.2.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-04-les-03",
+              "lesson_id": "course-ia-land-mod-04-les-03",
+              "title": "03 - Construindo o DNA Visual",
+              "display_title": "03 - Construindo o DNA Visual",
+              "order": 3,
+              "duration_seconds": 1009,
+              "duration_formatted": "0h 16m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/03 - Construindo o DNA Visual.mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/03 - Construindo o DNA Visual.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-4-3-docx",
+                  "title": "PROMPTS_AULA_4.3",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/PROMPTS_AULA_4.3.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-4-3-docx",
+                  "title": "Roteiro_Aula_4.3",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/Roteiro_Aula_4.3.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-04-les-04",
+              "lesson_id": "course-ia-land-mod-04-les-04",
+              "title": "04 - Direcao e producao de imagens",
+              "display_title": "04 - Direcao e producao de imagens",
+              "order": 4,
+              "duration_seconds": 640,
+              "duration_formatted": "0h 10m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/04 - Direcao e producao de imagens.mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/04 - Direcao e producao de imagens.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-4-4-docx",
+                  "title": "PROMPTS_AULA_4.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/PROMPTS_AULA_4.4.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-4-4-docx",
+                  "title": "Roteiro_Aula_4.4",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/Roteiro_Aula_4.4.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-04-les-05",
+              "lesson_id": "course-ia-land-mod-04-les-05",
+              "title": "05 - Direcao de movimento",
+              "display_title": "05 - Direcao de movimento",
+              "order": 5,
+              "duration_seconds": 1267,
+              "duration_formatted": "0h 21m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/05 - Direcao de movimento.mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/05 - Direcao de movimento.mp4",
+              "materials": [
+                {
+                  "id": "mat-prompts-aula-4-5-docx",
+                  "title": "PROMPTS_AULA_4.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/PROMPTS_AULA_4.5.docx"
+                },
+                {
+                  "id": "mat-roteiro-aula-4-5-docx",
+                  "title": "Roteiro_Aula_4.5",
+                  "type": "docx",
+                  "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/Roteiro_Aula_4.5.docx"
+                }
+              ]
+            },
+            {
+              "id": "course-ia-land-mod-04-les-06",
+              "lesson_id": "course-ia-land-mod-04-les-06",
+              "title": "06 - Gerando o Visual KIT",
+              "display_title": "06 - Gerando o Visual KIT",
+              "order": 6,
+              "duration_seconds": 1379,
+              "duration_formatted": "0h 22m",
+              "video_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/06 - Gerando o Visual KIT.mp4",
+              "relative_path": "AI LAB/IA-LAND/04 - Direcao Visual LAND-IA/06 - Gerando o Visual KIT.mp4",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "course-ia-land-mod-05",
+          "module_id": "course-ia-land-mod-05",
+          "title": "Módulo 05 - Construção Guiada por Seções",
+          "display_title": "Módulo 05 - Construção Guiada por Seções",
+          "order": 5,
+          "lessons_count": 6,
+          "duration_seconds": 10867,
+          "duration_formatted": "3h 01m",
+          "lessons": [
+            {
+              "id": "course-ia-land-mod-05-les-01",
+              "lesson_id": "course-ia-land-mod-05-les-01",
+              "title": "01 - 1 secao - HERO",
+              "display_title": "01 - 1 secao - HERO",
+              "order": 1,
+              "duration_seconds": 1140,
+              "duration_formatted": "0h 19m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/01 - 1 secao - HERO.mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/01 - 1 secao - HERO.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-05-les-02",
+              "lesson_id": "course-ia-land-mod-05-les-02",
+              "title": "02 - 2 secao - CONTEXTO E TRANSFORMACAO",
+              "display_title": "02 - 2 secao - CONTEXTO E TRANSFORMACAO",
+              "order": 2,
+              "duration_seconds": 1559,
+              "duration_formatted": "0h 25m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/02 - 2 secao - CONTEXTO E TRANSFORMACAO.mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/02 - 2 secao - CONTEXTO E TRANSFORMACAO.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-05-les-03",
+              "lesson_id": "course-ia-land-mod-05-les-03",
+              "title": "03 - 3 secao - SOLUCAO",
+              "display_title": "03 - 3 secao - SOLUCAO",
+              "order": 3,
+              "duration_seconds": 1958,
+              "duration_formatted": "0h 32m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/03 - 3 secao - SOLUCAO.mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/03 - 3 secao - SOLUCAO.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-05-les-04",
+              "lesson_id": "course-ia-land-mod-05-les-04",
+              "title": "04 - 4 secao - MECANISMO",
+              "display_title": "04 - 4 secao - MECANISMO",
+              "order": 4,
+              "duration_seconds": 2769,
+              "duration_formatted": "0h 46m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/04 - 4 secao - MECANISMO.mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/04 - 4 secao - MECANISMO.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-05-les-05",
+              "lesson_id": "course-ia-land-mod-05-les-05",
+              "title": "05 - 5 a 10 secao - METODO DE CONSTRUCAO RAPIDA (codex ou claude)",
+              "display_title": "05 - 5 a 10 secao - METODO DE CONSTRUCAO RAPIDA (codex ou claude)",
+              "order": 5,
+              "duration_seconds": 1556,
+              "duration_formatted": "0h 25m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/05 - 5 a 10 secao - METODO DE CONSTRUCAO RAPIDA (codex ou claude).mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/05 - 5 a 10 secao - METODO DE CONSTRUCAO RAPIDA (codex ou claude).mp4",
+              "materials": []
+            },
+            {
+              "id": "course-ia-land-mod-05-les-06",
+              "lesson_id": "course-ia-land-mod-05-les-06",
+              "title": "06 - Acabamentos Importantes da Experiencia",
+              "display_title": "06 - Acabamentos Importantes da Experiencia",
+              "order": 6,
+              "duration_seconds": 1885,
+              "duration_formatted": "0h 31m",
+              "video_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/06 - Acabamentos Importantes da Experiencia.mp4",
+              "relative_path": "AI LAB/IA-LAND/05 - Construcao Guiada por Secoes/06 - Acabamentos Importantes da Experiencia.mp4",
+              "materials": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course-web-designer-do-futuro",
+      "slug": "web-designer-do-futuro",
+      "raw_title": "Web Designer do Futuro",
+      "display_title": "Web Designer do Futuro — Sites & Experiências 3D com IA",
+      "detected_title": "Web Designer do Futuro",
+      "description": "Formação completa em Web Design potencializado por Inteligência Artificial: Google Antigravity, Claude Code, Skills, Design Systems, animações, elementos 3D interativos, portfólio no Behance e prospecção magnética de clientes.",
+      "provider": "AI LAB",
+      "categories": [
+        "web-apps",
+        "design-artes",
+        "ia-llms",
+        "negocios-financas"
+      ],
+      "detected_categories": [
+        "web-apps",
+        "design-artes",
+        "ia-llms"
+      ],
+      "tags": [
+        "Web Design",
+        "Google Antigravity",
+        "Claude Code",
+        "Skills",
+        "Design System",
+        "3D",
+        "Behance",
+        "Prospecção",
+        "AI LAB"
+      ],
+      "detected_tags": [
+        "Web Design",
+        "IA",
+        "Design System"
+      ],
+      "relative_path": "AI LAB/Web Designer do Futuro",
+      "modules_count": 5,
+      "lessons_count": 40,
+      "total_duration_seconds": 45370,
+      "total_duration_formatted": "12h 36m",
+      "cover_image": "/covers/cover-web-designer-do-futuro.jpg",
+      "is_featured": true,
+      "is_project": false,
+      "is_comece_por_aqui": false,
+      "is_hidden": false,
+      "classification_source": "manual",
+      "source": "ailab",
+      "modules": [
+        {
+          "id": "course-web-designer-do-futuro-mod-01",
+          "module_id": "course-web-designer-do-futuro-mod-01",
+          "title": "Módulo 1 - Introdução com a IA",
+          "display_title": "Módulo 1 - Introdução com a IA",
+          "order": 1,
+          "lessons_count": 7,
+          "duration_seconds": 3274,
+          "duration_formatted": "0h 54m",
+          "lessons": [
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-01",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-01",
+              "title": "01. introdução",
+              "display_title": "01. introdução",
+              "order": 1,
+              "duration_seconds": 149,
+              "duration_formatted": "0h 02m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/01. introdução/01. introdução.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/01. introdução/01. introdução.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/01. introdução/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-02",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-02",
+              "title": "02. Ferramentas",
+              "display_title": "02. Ferramentas",
+              "order": 2,
+              "duration_seconds": 817,
+              "duration_formatted": "0h 13m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/02. Ferramentas/02. Ferramentas.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/02. Ferramentas/02. Ferramentas.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/02. Ferramentas/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-03",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-03",
+              "title": "03. Boas práticas",
+              "display_title": "03. Boas práticas",
+              "order": 3,
+              "duration_seconds": 271,
+              "duration_formatted": "0h 04m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/03. Boas práticas/03. Boas práticas.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/03. Boas práticas/03. Boas práticas.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-04",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-04",
+              "title": "04. Como usar os templates",
+              "display_title": "04. Como usar os templates",
+              "order": 4,
+              "duration_seconds": 285,
+              "duration_formatted": "0h 04m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/04. Como usar os templates/04. Como usar os templates.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/04. Como usar os templates/04. Como usar os templates.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-05",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-05",
+              "title": "05. Google Antigravity",
+              "display_title": "05. Google Antigravity",
+              "order": 5,
+              "duration_seconds": 855,
+              "duration_formatted": "0h 14m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/05. Google Antigravity/05. Google Antigravity.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/05. Google Antigravity/05. Google Antigravity.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/05. Google Antigravity/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-06",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-06",
+              "title": "06. Claude Code",
+              "display_title": "06. Claude Code",
+              "order": 6,
+              "duration_seconds": 305,
+              "duration_formatted": "0h 05m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/06. Claude Code/06. Claude Code.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/06. Claude Code/06. Claude Code.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-01-les-07",
+              "lesson_id": "course-web-designer-do-futuro-mod-01-les-07",
+              "title": "07. As Skills",
+              "display_title": "07. As Skills",
+              "order": 7,
+              "duration_seconds": 592,
+              "duration_formatted": "0h 09m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/07. As Skills/07. As Skills.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 1 - Introdução com a IA/07. As Skills/07. As Skills.mp4",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "course-web-designer-do-futuro-mod-02",
+          "module_id": "course-web-designer-do-futuro-mod-02",
+          "title": "Módulo 2 - Produtividade 10X",
+          "display_title": "Módulo 2 - Produtividade 10X",
+          "order": 2,
+          "lessons_count": 5,
+          "duration_seconds": 3292,
+          "duration_formatted": "0h 54m",
+          "lessons": [
+            {
+              "id": "course-web-designer-do-futuro-mod-02-les-01",
+              "lesson_id": "course-web-designer-do-futuro-mod-02-les-01",
+              "title": "01. Estrutura de uma página de vendas",
+              "display_title": "01. Estrutura de uma página de vendas",
+              "order": 1,
+              "duration_seconds": 387,
+              "duration_formatted": "0h 06m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/01. Estrutura de uma página de vendas/01. Estrutura de uma página de vendas.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/01. Estrutura de uma página de vendas/01. Estrutura de uma página de vendas.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/01. Estrutura de uma página de vendas/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-02-les-02",
+              "lesson_id": "course-web-designer-do-futuro-mod-02-les-02",
+              "title": "02. Criando a copy de uma página",
+              "display_title": "02. Criando a copy de uma página",
+              "order": 2,
+              "duration_seconds": 671,
+              "duration_formatted": "0h 11m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/02. Criando a copy de uma página/02. Criando a copy de uma página.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/02. Criando a copy de uma página/02. Criando a copy de uma página.mp4",
+              "materials": [
+                {
+                  "id": "mat-direct-response-copywriter-zip",
+                  "title": "direct-response-copywriter",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/02. Criando a copy de uma página/direct-response-copywriter.zip"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-02-les-03",
+              "lesson_id": "course-web-designer-do-futuro-mod-02-les-03",
+              "title": "03. Referências e como baixar",
+              "display_title": "03. Referências e como baixar",
+              "order": 3,
+              "duration_seconds": 909,
+              "duration_formatted": "0h 15m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/03. Referências e como baixar/03. Referências e como baixar.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/03. Referências e como baixar/03. Referências e como baixar.mp4",
+              "materials": [
+                {
+                  "id": "mat-referencias-zip",
+                  "title": "REFERÊNCIAS",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/03. Referências e como baixar/REFERÊNCIAS.zip"
+                },
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/03. Referências e como baixar/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-02-les-04",
+              "lesson_id": "course-web-designer-do-futuro-mod-02-les-04",
+              "title": "04. Construindo seu Design System",
+              "display_title": "04. Construindo seu Design System",
+              "order": 4,
+              "duration_seconds": 836,
+              "duration_formatted": "0h 13m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/04. Construindo seu Design System/04. Construindo seu Design System.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/04. Construindo seu Design System/04. Construindo seu Design System.mp4",
+              "materials": [
+                {
+                  "id": "mat-claude-code-design-system-extractor-skill",
+                  "title": "CLAUDE-CODE-design-system-extractor",
+                  "type": "skill",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/04. Construindo seu Design System/CLAUDE-CODE-design-system-extractor.skill"
+                },
+                {
+                  "id": "mat-design-system-generator-antigravity-zip",
+                  "title": "design-system-generator - Antigravity",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/04. Construindo seu Design System/design-system-generator - Antigravity.zip"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-02-les-05",
+              "lesson_id": "course-web-designer-do-futuro-mod-02-les-05",
+              "title": "05. Editando o Design System",
+              "display_title": "05. Editando o Design System",
+              "order": 5,
+              "duration_seconds": 489,
+              "duration_formatted": "0h 08m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/05. Editando o Design System/05. Editando o Design System.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 2 - Produtividade 10X/05. Editando o Design System/05. Editando o Design System.mp4",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "course-web-designer-do-futuro-mod-03",
+          "module_id": "course-web-designer-do-futuro-mod-03",
+          "title": "Módulo 3 - Construindo suas experiências Visuais",
+          "display_title": "Módulo 3 - Construindo suas experiências Visuais",
+          "order": 3,
+          "lessons_count": 17,
+          "duration_seconds": 29988,
+          "duration_formatted": "8h 19m",
+          "lessons": [
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-01",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-01",
+              "title": "[Como editar páginas com IA] Como editar sua página (CMS)",
+              "display_title": "[Como editar páginas com IA] Como editar sua página (CMS)",
+              "order": 1,
+              "duration_seconds": 847,
+              "duration_formatted": "0h 14m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Como editar páginas com IA/Como editar sua página (CMS)/Como editar sua página (CMS).mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Como editar páginas com IA/Como editar sua página (CMS)/Como editar sua página (CMS).mp4",
+              "materials": [
+                {
+                  "id": "mat-ajustar-pagina-cms-zip",
+                  "title": "Ajustar Página CMS",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Como editar páginas com IA/Como editar sua página (CMS)/Ajustar Página CMS.zip"
+                },
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Como editar páginas com IA/Como editar sua página (CMS)/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-02",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-02",
+              "title": "[Construindo sua primeira página] 01. Criando uma página",
+              "display_title": "[Construindo sua primeira página] 01. Criando uma página",
+              "order": 2,
+              "duration_seconds": 3613,
+              "duration_formatted": "1h 00m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/01. Criando uma página/01. Criando uma página.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/01. Criando uma página/01. Criando uma página.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/01. Criando uma página/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-03",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-03",
+              "title": "[Construindo sua primeira página] 02. Terminando de construir",
+              "display_title": "[Construindo sua primeira página] 02. Terminando de construir",
+              "order": 3,
+              "duration_seconds": 1162,
+              "duration_formatted": "0h 19m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/02. Terminando de construir/02. Terminando de construir.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/02. Terminando de construir/02. Terminando de construir.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-04",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-04",
+              "title": "[Construindo sua primeira página] 03. Animando a página",
+              "display_title": "[Construindo sua primeira página] 03. Animando a página",
+              "order": 4,
+              "duration_seconds": 1048,
+              "duration_formatted": "0h 17m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/03. Animando a página/03. Animando a página.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/03. Animando a página/03. Animando a página.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-05",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-05",
+              "title": "[Construindo sua primeira página] 04. Colocando no ar",
+              "display_title": "[Construindo sua primeira página] 04. Colocando no ar",
+              "order": 5,
+              "duration_seconds": 711,
+              "duration_formatted": "0h 11m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/04. Colocando no ar/04. Colocando no ar.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/04. Colocando no ar/04. Colocando no ar.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-06",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-06",
+              "title": "[Construindo sua primeira página] 05. Processo de Otimização",
+              "display_title": "[Construindo sua primeira página] 05. Processo de Otimização",
+              "order": 6,
+              "duration_seconds": 1611,
+              "duration_formatted": "0h 26m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/05. Processo de Otimização/05. Processo de Otimização.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Construindo sua primeira página/05. Processo de Otimização/05. Processo de Otimização.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-07",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-07",
+              "title": "[Criando mais uma página do Zero] 01. Construindo a Hero Section Animada",
+              "display_title": "[Criando mais uma página do Zero] 01. Construindo a Hero Section Animada",
+              "order": 7,
+              "duration_seconds": 3360,
+              "duration_formatted": "0h 56m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/01. Construindo a Hero Section Animada/01. Construindo a Hero Section Animada.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/01. Construindo a Hero Section Animada/01. Construindo a Hero Section Animada.mp4",
+              "materials": [
+                {
+                  "id": "mat-extract-alpha-frames-zip",
+                  "title": "extract-alpha-frames",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/01. Construindo a Hero Section Animada/extract-alpha-frames.zip"
+                },
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/01. Construindo a Hero Section Animada/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-08",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-08",
+              "title": "[Criando mais uma página do Zero] 02. Construindo o resto da página",
+              "display_title": "[Criando mais uma página do Zero] 02. Construindo o resto da página",
+              "order": 8,
+              "duration_seconds": 3028,
+              "duration_formatted": "0h 50m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/02. Construindo o resto da página/02. Construindo o resto da página.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/02. Construindo o resto da página/02. Construindo o resto da página.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-09",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-09",
+              "title": "[Criando mais uma página do Zero] 03. Responsividade",
+              "display_title": "[Criando mais uma página do Zero] 03. Responsividade",
+              "order": 9,
+              "duration_seconds": 2561,
+              "duration_formatted": "0h 42m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/03. Responsividade/03. Responsividade.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/03. Responsividade/03. Responsividade.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-10",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-10",
+              "title": "[Criando mais uma página do Zero] 04. Processo de Otimização",
+              "display_title": "[Criando mais uma página do Zero] 04. Processo de Otimização",
+              "order": 10,
+              "duration_seconds": 1009,
+              "duration_formatted": "0h 16m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/04. Processo de Otimização/04. Processo de Otimização.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando mais uma página do Zero/04. Processo de Otimização/04. Processo de Otimização.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-11",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-11",
+              "title": "[Criando Página de Captura] Criando uma Página de captura",
+              "display_title": "[Criando Página de Captura] Criando uma Página de captura",
+              "order": 11,
+              "duration_seconds": 2411,
+              "duration_formatted": "0h 40m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando Página de Captura/Criando uma Página de captura/Criando uma Página de captura.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando Página de Captura/Criando uma Página de captura/Criando uma Página de captura.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando Página de Captura/Criando uma Página de captura/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-12",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-12",
+              "title": "[Criando página imersiva com elemento 3D] 01 - Página com elemento 3D animado",
+              "display_title": "[Criando página imersiva com elemento 3D] 01 - Página com elemento 3D animado",
+              "order": 12,
+              "duration_seconds": 606,
+              "duration_formatted": "0h 10m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/01 - Página com elemento 3D animado/01 - Página com elemento 3D animado.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/01 - Página com elemento 3D animado/01 - Página com elemento 3D animado.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-13",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-13",
+              "title": "[Criando página imersiva com elemento 3D] 02 - Página com elemento 3D animado",
+              "display_title": "[Criando página imersiva com elemento 3D] 02 - Página com elemento 3D animado",
+              "order": 13,
+              "duration_seconds": 2123,
+              "duration_formatted": "0h 35m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/02 - Página com elemento 3D animado/02 - Página com elemento 3D animado.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/02 - Página com elemento 3D animado/02 - Página com elemento 3D animado.mp4",
+              "materials": [
+                {
+                  "id": "mat-arquivo-da-pagina-pra-baixar-zip",
+                  "title": "Arquivo da pagina pra baixar",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/02 - Página com elemento 3D animado/Arquivo da pagina pra baixar.zip"
+                },
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Criando página imersiva com elemento 3D/02 - Página com elemento 3D animado/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-14",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-14",
+              "title": "[Hero Section Lendárias] 01 - Página com Background Animado",
+              "display_title": "[Hero Section Lendárias] 01 - Página com Background Animado",
+              "order": 14,
+              "duration_seconds": 1722,
+              "duration_formatted": "0h 28m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/01 - Página com Background Animado/01 - Página com Background Animado.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/01 - Página com Background Animado/01 - Página com Background Animado.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-15",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-15",
+              "title": "[Hero Section Lendárias] 02 - Página com Interação com Scroll",
+              "display_title": "[Hero Section Lendárias] 02 - Página com Interação com Scroll",
+              "order": 15,
+              "duration_seconds": 1233,
+              "duration_formatted": "0h 20m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/02 - Página com Interação com Scroll/02 - Página com Interação com Scroll.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/02 - Página com Interação com Scroll/02 - Página com Interação com Scroll.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-16",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-16",
+              "title": "[Hero Section Lendárias] 03 - Página com Efeito de Tracking de Movimentos",
+              "display_title": "[Hero Section Lendárias] 03 - Página com Efeito de Tracking de Movimentos",
+              "order": 16,
+              "duration_seconds": 798,
+              "duration_formatted": "0h 13m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/03 - Página com Efeito de Tracking de Movimentos/03 - Página com Efeito de Tracking de Movimentos.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/03 - Página com Efeito de Tracking de Movimentos/03 - Página com Efeito de Tracking de Movimentos.mp4",
+              "materials": [
+                {
+                  "id": "mat-sobre-esta-aula-txt",
+                  "title": "Sobre esta aula",
+                  "type": "txt",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/03 - Página com Efeito de Tracking de Movimentos/Sobre esta aula.txt"
+                }
+              ]
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-03-les-17",
+              "lesson_id": "course-web-designer-do-futuro-mod-03-les-17",
+              "title": "[Hero Section Lendárias] 04 - Página com Seletor Animado",
+              "display_title": "[Hero Section Lendárias] 04 - Página com Seletor Animado",
+              "order": 17,
+              "duration_seconds": 2145,
+              "duration_formatted": "0h 35m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/04 - Página com Seletor Animado/04 - Página com Seletor Animado.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/04 - Página com Seletor Animado/04 - Página com Seletor Animado.mp4",
+              "materials": [
+                {
+                  "id": "mat-1-prompts-por-etapa-zip",
+                  "title": "1 - Prompts por etapa",
+                  "type": "zip",
+                  "relative_path": "AI LAB/Web Designer do Futuro/Módulo 3 - Construindo suas experiências Visuais/Hero Section Lendárias/04 - Página com Seletor Animado/1 - Prompts por etapa.zip"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "course-web-designer-do-futuro-mod-04",
+          "module_id": "course-web-designer-do-futuro-mod-04",
+          "title": "Módulo 4 - Portfólio Premium",
+          "display_title": "Módulo 4 - Portfólio Premium",
+          "order": 4,
+          "lessons_count": 4,
+          "duration_seconds": 4389,
+          "duration_formatted": "1h 13m",
+          "lessons": [
+            {
+              "id": "course-web-designer-do-futuro-mod-04-les-01",
+              "lesson_id": "course-web-designer-do-futuro-mod-04-les-01",
+              "title": "01. A importância do Portfólio",
+              "display_title": "01. A importância do Portfólio",
+              "order": 1,
+              "duration_seconds": 241,
+              "duration_formatted": "0h 04m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/01. A importância do Portfólio/01. A importância do Portfólio.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/01. A importância do Portfólio/01. A importância do Portfólio.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-04-les-02",
+              "lesson_id": "course-web-designer-do-futuro-mod-04-les-02",
+              "title": "02. Montando um portfólio sem clientes",
+              "display_title": "02. Montando um portfólio sem clientes",
+              "order": 2,
+              "duration_seconds": 370,
+              "duration_formatted": "0h 06m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/02. Montando um portfólio sem clientes/02. Montando um portfólio sem clientes.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/02. Montando um portfólio sem clientes/02. Montando um portfólio sem clientes.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-04-les-03",
+              "lesson_id": "course-web-designer-do-futuro-mod-04-les-03",
+              "title": "04. Tudo sobre o Behance",
+              "display_title": "04. Tudo sobre o Behance",
+              "order": 3,
+              "duration_seconds": 618,
+              "duration_formatted": "0h 10m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/04. Tudo sobre o Behance/04. Tudo sobre o Behance.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/04. Tudo sobre o Behance/04. Tudo sobre o Behance.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-04-les-04",
+              "lesson_id": "course-web-designer-do-futuro-mod-04-les-04",
+              "title": "05. Criando um Projeto PREMIUM no behance",
+              "display_title": "05. Criando um Projeto PREMIUM no behance",
+              "order": 4,
+              "duration_seconds": 3160,
+              "duration_formatted": "0h 52m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/05. Criando um Projeto PREMIUM no behance/05. Criando um Projeto PREMIUM no behance.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 4 - Portfólio Premium/05. Criando um Projeto PREMIUM no behance/05. Criando um Projeto PREMIUM no behance.mp4",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "id": "course-web-designer-do-futuro-mod-05",
+          "module_id": "course-web-designer-do-futuro-mod-05",
+          "title": "Módulo 5 - Prospecção Magnética",
+          "display_title": "Módulo 5 - Prospecção Magnética",
+          "order": 5,
+          "lessons_count": 7,
+          "duration_seconds": 4427,
+          "duration_formatted": "1h 13m",
+          "lessons": [
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-01",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-01",
+              "title": "01. Os dois tipos de Prospecção",
+              "display_title": "01. Os dois tipos de Prospecção",
+              "order": 1,
+              "duration_seconds": 551,
+              "duration_formatted": "0h 09m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/01. Os dois tipos de Prospecção/01. Os dois tipos de Prospecção.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/01. Os dois tipos de Prospecção/01. Os dois tipos de Prospecção.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-02",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-02",
+              "title": "02. Precificação",
+              "display_title": "02. Precificação",
+              "order": 2,
+              "duration_seconds": 767,
+              "duration_formatted": "0h 12m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/02. Precificação/02. Precificação.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/02. Precificação/02. Precificação.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-03",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-03",
+              "title": "03. Carreira no Behance",
+              "display_title": "03. Carreira no Behance",
+              "order": 3,
+              "duration_seconds": 562,
+              "duration_formatted": "0h 09m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/03. Carreira no Behance/03. Carreira no Behance.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/03. Carreira no Behance/03. Carreira no Behance.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-04",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-04",
+              "title": "04. Biblioteca de Anúncios",
+              "display_title": "04. Biblioteca de Anúncios",
+              "order": 4,
+              "duration_seconds": 730,
+              "duration_formatted": "0h 12m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/04. Biblioteca de Anúncios/04. Biblioteca de Anúncios.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/04. Biblioteca de Anúncios/04. Biblioteca de Anúncios.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-05",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-05",
+              "title": "05. Essa é a melhor forma de conseguir clientes o mais rápido",
+              "display_title": "05. Essa é a melhor forma de conseguir clientes o mais rápido",
+              "order": 5,
+              "duration_seconds": 664,
+              "duration_formatted": "0h 11m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/05. Essa é a melhor forma de conseguir clientes o mais rápido/05. Essa é a melhor forma de conseguir clientes o mais rápido.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/05. Essa é a melhor forma de conseguir clientes o mais rápido/05. Essa é a melhor forma de conseguir clientes o mais rápido.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-06",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-06",
+              "title": "06. Prospecção na prática",
+              "display_title": "06. Prospecção na prática",
+              "order": 6,
+              "duration_seconds": 834,
+              "duration_formatted": "0h 13m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/06. Prospecção na prática/06. Prospecção na prática.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/06. Prospecção na prática/06. Prospecção na prática.mp4",
+              "materials": []
+            },
+            {
+              "id": "course-web-designer-do-futuro-mod-05-les-07",
+              "lesson_id": "course-web-designer-do-futuro-mod-05-les-07",
+              "title": "07. Prospecção Passiva",
+              "display_title": "07. Prospecção Passiva",
+              "order": 7,
+              "duration_seconds": 319,
+              "duration_formatted": "0h 05m",
+              "video_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/07. Prospecção Passiva/07. Prospecção Passiva.mp4",
+              "relative_path": "AI LAB/Web Designer do Futuro/Módulo 5 - Prospecção Magnética/07. Prospecção Passiva/07. Prospecção Passiva.mp4",
               "materials": []
             }
           ]
