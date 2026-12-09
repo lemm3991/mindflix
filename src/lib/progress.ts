@@ -18,10 +18,10 @@ export const DEFAULT_PREFERENCES: UserPreferences = {
   auto_resume: true,
   remember_speed_per_course: false,
   parallax_enabled: false,
-  interactive_bg_enabled: true,
-  reduce_motion: false,
+  interactive_bg_enabled: false,
+  reduce_motion: true,
   theme_id: 'cyan-indigo',
-  background_style: 'waves',
+  background_style: 'aurora',
   gemini_api_key: '',
   selected_categories: [],
   first_login_notice_seen: false

@@ -57,12 +57,12 @@ export const BACKGROUND_PRESETS: BackgroundPreset[] = [
 
 export function getBackgroundPreset(id?: string): BackgroundPreset {
   const found = BACKGROUND_PRESETS.find(b => b.id === id);
-  return found || BACKGROUND_PRESETS[0];
+  return found || BACKGROUND_PRESETS.find(b => b.id === 'aurora') || BACKGROUND_PRESETS[0];
 }
 
 export function applyBackgroundStyle(styleId: string): void {
   if (typeof document === 'undefined') return;
-  const valid = BACKGROUND_PRESETS.some(b => b.id === styleId) ? styleId : 'waves';
+  const valid = BACKGROUND_PRESETS.some(b => b.id === styleId) ? styleId : 'aurora';
   document.documentElement.setAttribute('data-bg-style', valid);
   window.dispatchEvent(new CustomEvent('mindflix:background-changed', {
     detail: { styleId: valid }

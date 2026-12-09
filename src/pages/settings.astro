@@ -237,7 +237,7 @@ categories.forEach(cat => {
           </div>
           <div class="setting-control">
             <label class="switch">
-              <input type="checkbox" id="pref-interactive-bg" checked />
+              <input type="checkbox" id="pref-interactive-bg" />
               <span class="slider"></span>
             </label>
           </div>
@@ -250,7 +250,7 @@ categories.forEach(cat => {
           </div>
           <div class="setting-control">
             <label class="switch">
-              <input type="checkbox" id="pref-reduce-motion" />
+              <input type="checkbox" id="pref-reduce-motion" checked />
               <span class="slider"></span>
             </label>
           </div>
@@ -407,7 +407,7 @@ categories.forEach(cat => {
   }
 
   let activeThemeId = getUserPreferences().theme_id || 'cyan-indigo';
-  let activeBgId = getUserPreferences().background_style || 'waves';
+  let activeBgId = getUserPreferences().background_style || 'aurora';
 
   const autoplay = document.getElementById('pref-autoplay') as HTMLInputElement | null;
   const autoResume = document.getElementById('pref-auto-resume') as HTMLInputElement | null;
@@ -469,7 +469,7 @@ categories.forEach(cat => {
   function loadFormValues() {
     const prefs = getUserPreferences();
     activeThemeId = prefs.theme_id || 'cyan-indigo';
-    activeBgId = prefs.background_style || 'waves';
+    activeBgId = prefs.background_style || 'aurora';
     applyTheme(activeThemeId);
     applyBackgroundStyle(activeBgId);
     updateThemeCardsUI();

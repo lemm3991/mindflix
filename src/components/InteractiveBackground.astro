@@ -104,7 +104,7 @@ const { disableInteraction = false } = Astro.props;
       let dpr = Math.min(window.devicePixelRatio || 1, 2);
 
       let currentTheme: ThemePreset = getThemePreset(getUserPreferences().theme_id);
-      let currentStyle: BackgroundStyleId = (getUserPreferences().background_style as BackgroundStyleId) || 'waves';
+      let currentStyle: BackgroundStyleId = (getUserPreferences().background_style as BackgroundStyleId) || 'aurora';
       
       applyTheme(currentTheme.id);
 

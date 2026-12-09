@@ -62,7 +62,7 @@ const isWatchPage = disableBgInteraction || currentPath.startsWith('/watch');
         }
 
         function applyInlineBg(bgStyle) {
-          var s = bgStyle || 'waves';
+          var s = bgStyle || 'aurora';
           document.documentElement.setAttribute('data-bg-style', s);
         }
 
@@ -82,7 +82,7 @@ const isWatchPage = disableBgInteraction || currentPath.startsWith('/watch');
               var prefsStr = localStorage.getItem(prefKey) || localStorage.getItem('mindflix_preferences');
               if (prefsStr) {
                 var prefs = JSON.parse(prefsStr);
-                if (prefs.reduce_motion) {
+                if (prefs.reduce_motion !== false) {
                   document.documentElement.classList.add('reduce-motion');
                 } else {
                   document.documentElement.classList.remove('reduce-motion');
@@ -90,9 +90,10 @@ const isWatchPage = disableBgInteraction || currentPath.startsWith('/watch');
                 if (prefs.theme_id) {
                   applyInlineTheme(prefs.theme_id);
                 }
-                if (prefs.background_style) {
-                  applyInlineBg(prefs.background_style);
-                }
+                applyInlineBg(prefs.background_style || 'aurora');
+              } else {
+                document.documentElement.classList.add('reduce-motion');
+                applyInlineBg('aurora');
               }
             } catch (e) {}
           } else {
@@ -101,8 +102,16 @@ const isWatchPage = disableBgInteraction || currentPath.startsWith('/watch');
               var prefsStr = localStorage.getItem('mindflix_preferences');
               if (prefsStr) {
                 var prefs = JSON.parse(prefsStr);
+                if (prefs.reduce_motion !== false) {
+                  document.documentElement.classList.add('reduce-motion');
+                } else {
+                  document.documentElement.classList.remove('reduce-motion');
+                }
                 if (prefs.theme_id) applyInlineTheme(prefs.theme_id);
-                if (prefs.background_style) applyInlineBg(prefs.background_style);
+                applyInlineBg(prefs.background_style || 'aurora');
+              } else {
+                document.documentElement.classList.add('reduce-motion');
+                applyInlineBg('aurora');
               }
             } catch (e) {}
           }

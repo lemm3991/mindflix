@@ -58,7 +58,7 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
     <div class="next-overlay-card">
       <span class="next-badge">Próxima Aula</span>
       <h3 class="next-title" id="next-overlay-title">{nextLessonTitle}</h3>
-      <p class="next-countdown-text" id="next-countdown-text">Iniciando em <span id="countdown-secs">3</span>s...</p>
+      <p class="next-countdown-text" id="next-countdown-text">Iniciando em <span id="countdown-secs">2</span>s...</p>
       
       <div class="next-overlay-actions">
         {nextLessonHref && (
@@ -214,8 +214,17 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
               </div>
             </div>
 
-            <!-- Right Controls: Speed, PiP, Focus, Fullscreen -->
+            <!-- Right Controls: Autoplay, Speed, PiP, Focus, Fullscreen -->
             <div class="controls-right">
+              <!-- Autoplay Toggle -->
+              <button type="button" class="ctrl-btn ctrl-btn-autoplay active" id="btn-autoplay-toggle" title="Autoplay da Próxima Aula (Ativado)" aria-pressed="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="5 4 15 12 5 20 5 4"></polygon>
+                  <line x1="19" y1="5" x2="19" y2="19"></line>
+                </svg>
+                <span class="autoplay-pill-label">Auto</span>
+              </button>
+
               <!-- Playback Speed Popover -->
               <div class="speed-popover-container" id="player-speed-container">
                 <button type="button" class="ctrl-btn ctrl-btn-speed" id="btn-player-speed" title="Velocidade do vídeo">
@@ -393,6 +402,7 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
   const btnComplete = document.getElementById('btn-toggle-complete');
   const completeText = document.getElementById('complete-btn-text');
   const btnFocus = document.getElementById('btn-focus-mode');
+  const btnAutoplay = document.getElementById('btn-autoplay-toggle');
   const btnPip = document.getElementById('btn-pip-mode');
   const errorOverlay = document.getElementById('video-error-overlay');
   const retryBtn = document.getElementById('btn-retry-video');
@@ -422,16 +432,16 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
   const rippleRight = document.getElementById('ripple-right');
 
   const courseId = wrapper?.getAttribute('data-course-id') || '';
-  const lessonId = wrapper?.getAttribute('data-lesson-id') || '';
-  const nextHref = wrapper?.getAttribute('data-next-href') || '';
-  const relPath = wrapper?.getAttribute('data-relative-path') || '';
+  let lessonId = wrapper?.getAttribute('data-lesson-id') || '';
+  let nextHref = wrapper?.getAttribute('data-next-href') || '';
+  let relPath = wrapper?.getAttribute('data-relative-path') || '';
   const courseTitle = wrapper?.getAttribute('data-course-title') || '';
-  const lessonTitle = wrapper?.getAttribute('data-lesson-title') || '';
-  const moduleTitle = wrapper?.getAttribute('data-module-title') || '';
+  let lessonTitle = wrapper?.getAttribute('data-lesson-title') || '';
+  let moduleTitle = wrapper?.getAttribute('data-module-title') || '';
   const trilhaId = wrapper?.getAttribute('data-trilha-id') || '';
   const trilhaTitle = wrapper?.getAttribute('data-trilha-title') || '';
-  const explicitWatchUrl = wrapper?.getAttribute('data-watch-url') || '';
-  const currentWatchUrl = explicitWatchUrl || (trilhaId ? `/watch/trilha/${trilhaId}/${lessonId}` : `/watch/${courseId}/${lessonId}`);
+  let explicitWatchUrl = wrapper?.getAttribute('data-watch-url') || '';
+  let currentWatchUrl = explicitWatchUrl || (trilhaId ? `/watch/trilha/${trilhaId}/${lessonId}` : `/watch/${courseId}/${lessonId}`);
 
   function formatTime(seconds: number): string {
     if (isNaN(seconds) || seconds < 0) return '00:00';
@@ -458,9 +468,31 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
 
     const prefs = getUserPreferences();
     let currentSpeed = prefs.playback_speed || 1.0;
+    let isAutoplayEnabled = prefs.autoplay_next !== false;
     let countdownInterval: any = null;
     let hideControlsTimeout: any = null;
     let retriedWithSync = false;
+
+    function updateAutoplayUI() {
+      if (!btnAutoplay) return;
+      btnAutoplay.classList.toggle('active', isAutoplayEnabled);
+      btnAutoplay.setAttribute('aria-pressed', isAutoplayEnabled ? 'true' : 'false');
+      btnAutoplay.title = isAutoplayEnabled ? 'Autoplay da Próxima Aula (Ativado)' : 'Autoplay da Próxima Aula (Desativado)';
+    }
+    updateAutoplayUI();
+
+    btnAutoplay?.addEventListener('click', async () => {
+      isAutoplayEnabled = !isAutoplayEnabled;
+      updateAutoplayUI();
+      await saveUserPreferences({ autoplay_next: isAutoplayEnabled });
+      showToast(isAutoplayEnabled ? 'Autoplay ativado' : 'Autoplay desativado', 'info', 1800);
+    });
+
+    window.addEventListener('mindflix:preferences-updated', () => {
+      const updated = getUserPreferences();
+      isAutoplayEnabled = updated.autoplay_next !== false;
+      updateAutoplayUI();
+    });
 
     function applyPlaybackSpeed(speed: number) {
       currentSpeed = speed;
@@ -559,7 +591,23 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
         updateVolumeUI(vid.volume, vid.muted);
       });
 
-      // 1. Resume saved position or URL timestamp parameter (?t=X)
+      // 1. Resume saved position, URL timestamp parameter (?t=X), or pending autoplay from next lesson
+      const pendingAutoplay = sessionStorage.getItem('mindflix_pending_autoplay') === '1';
+      const pendingFullscreen = sessionStorage.getItem('mindflix_pending_fullscreen') === '1';
+      if (pendingAutoplay) sessionStorage.removeItem('mindflix_pending_autoplay');
+      if (pendingFullscreen) sessionStorage.removeItem('mindflix_pending_fullscreen');
+
+      const tryAutoStart = () => {
+        if (!pendingAutoplay) return;
+        vid.play().catch(() => {
+          vid.muted = true;
+          vid.play().catch(() => {});
+        });
+        if (pendingFullscreen && !document.fullscreenElement) {
+          cinemaContainer?.requestFullscreen?.().catch(() => {});
+        }
+      };
+
       const urlParams = new URLSearchParams(window.location.search);
       const urlTimeParam = urlParams.get('t') || urlParams.get('time');
       const targetTimeFromUrl = urlTimeParam ? parseFloat(urlTimeParam) : null;
@@ -571,6 +619,7 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
           } else if (targetTimeFromUrl > 0) {
             vid.currentTime = targetTimeFromUrl;
           }
+          tryAutoStart();
         };
         vid.addEventListener('loadedmetadata', setUrlTime, { once: true });
         if (vid.readyState >= 1) setUrlTime();
@@ -582,10 +631,14 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
             if (!isNaN(vid.duration) && saved.position_seconds < vid.duration - 2) {
               vid.currentTime = saved.position_seconds;
             }
+            tryAutoStart();
           };
           vid.addEventListener('loadedmetadata', setResumeTime, { once: true });
           if (vid.readyState >= 1) setResumeTime();
           showToast(`Continuando de ${formatTime(saved.position_seconds)}`, 'info', 2500);
+        } else if (pendingAutoplay) {
+          if (vid.readyState >= 1) tryAutoStart();
+          else vid.addEventListener('loadedmetadata', tryAutoStart, { once: true });
         }
       }
 
@@ -634,6 +687,93 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
 
       // 3. Auto Completion & Advance to Next Lesson
       let hasCompleted = false;
+
+      const advanceToNextLesson = async () => {
+        if (!nextHref) return;
+        const targetHref = nextHref;
+        const isFS = Boolean(document.fullscreenElement || (document as any).webkitFullscreenElement);
+
+        if (isFS) {
+          try {
+            const res = await fetch(targetHref, { credentials: 'same-origin' });
+            if (res.ok) {
+              const html = await res.text();
+              const doc = new DOMParser().parseFromString(html, 'text/html');
+              const nextWrapper = doc.getElementById('player-wrapper');
+              const nextVid = doc.getElementById('main-video-player') as HTMLVideoElement | null;
+              const nextStreamSrc = nextVid?.getAttribute('data-src') || nextVid?.getAttribute('src') || '';
+
+              if (nextWrapper && nextStreamSrc) {
+                lessonId = nextWrapper.getAttribute('data-lesson-id') || lessonId;
+                nextHref = nextWrapper.getAttribute('data-next-href') || '';
+                relPath = nextWrapper.getAttribute('data-relative-path') || '';
+                lessonTitle = nextWrapper.getAttribute('data-lesson-title') || lessonTitle;
+                moduleTitle = nextWrapper.getAttribute('data-module-title') || moduleTitle;
+                explicitWatchUrl = nextWrapper.getAttribute('data-watch-url') || targetHref;
+                currentWatchUrl = explicitWatchUrl;
+                const nextTitleStr = nextWrapper.getAttribute('data-next-title') || 'Próxima Aula';
+
+                wrapper?.setAttribute('data-lesson-id', lessonId);
+                wrapper?.setAttribute('data-next-href', nextHref);
+                wrapper?.setAttribute('data-next-title', nextTitleStr);
+                wrapper?.setAttribute('data-relative-path', relPath);
+                wrapper?.setAttribute('data-lesson-title', lessonTitle);
+                wrapper?.setAttribute('data-watch-url', currentWatchUrl);
+
+                const topTitle = document.querySelector('.top-lesson-title');
+                if (topTitle) topTitle.textContent = lessonTitle;
+                const pageTitle = document.querySelector('.lesson-main-title');
+                if (pageTitle) pageTitle.textContent = lessonTitle;
+                const overlayTitle = document.getElementById('next-overlay-title');
+                if (overlayTitle) overlayTitle.textContent = nextTitleStr;
+                if (btnPlayNextNow) (btnPlayNextNow as HTMLAnchorElement).href = nextHref || '#';
+                const manualNext = document.getElementById('manual-next-link') as HTMLAnchorElement | null;
+                if (manualNext) manualNext.href = nextHref || '#';
+
+                document.title = doc.title || document.title;
+                window.history.pushState({}, '', targetHref);
+
+                // Update sidebar active lesson highlight
+                document.querySelectorAll('.lesson-link.active, .playlist-lesson-item.active').forEach(el => el.classList.remove('active'));
+                document.querySelectorAll(`a[href="${targetHref}"]`).forEach(el => el.classList.add('active'));
+
+                hasCompleted = false;
+                retriedWithSync = false;
+                if (overlay) overlay.style.display = 'none';
+                updateCompleteUI(Boolean(getLessonProgress(lessonId)?.completed));
+
+                saveLastWatchedLesson({
+                  courseId,
+                  courseTitle: courseTitle || 'Curso',
+                  lessonId,
+                  lessonTitle: lessonTitle || 'Aula',
+                  moduleTitle: moduleTitle || undefined,
+                  trilhaId: trilhaId || undefined,
+                  trilhaTitle: trilhaTitle || undefined,
+                  watchUrl: currentWatchUrl
+                });
+
+                vid.src = buildServerStreamUrl(relPath) || nextStreamSrc;
+                vid.setAttribute('data-src', vid.src);
+                vid.playbackRate = currentSpeed;
+                vid.load();
+                vid.play().catch(() => {
+                  vid.muted = true;
+                  vid.play().catch(() => {});
+                });
+                return;
+              }
+            }
+          } catch (err) {
+            console.warn('[MindFlix Autoplay] Seamless fullscreen switch fallback:', err);
+          }
+          sessionStorage.setItem('mindflix_pending_fullscreen', '1');
+        }
+
+        sessionStorage.setItem('mindflix_pending_autoplay', '1');
+        window.location.href = targetHref;
+      };
+
       const triggerCompletionAndNext = async () => {
         if (hasCompleted) return;
         hasCompleted = true;
@@ -646,10 +786,22 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
         }));
 
         if (nextHref) {
-          showToast('Aula concluída! Passando para a próxima...', 'success', 3000);
+          const curPrefs = getUserPreferences();
+          const shouldAutoplay = curPrefs.autoplay_next !== false;
+
+          if (!shouldAutoplay) {
+            showToast('Aula concluída!', 'success', 2500);
+            if (overlay) {
+              overlay.style.display = 'flex';
+              if (countdownText) countdownText.textContent = 'Autoplay desativado — clique para avançar.';
+            }
+            return;
+          }
+
+          showToast('Aula concluída! Próxima aula em 2s...', 'success', 2000);
           if (overlay) {
             overlay.style.display = 'flex';
-            let count = 3;
+            let count = 2;
             if (countdownSecs) countdownSecs.textContent = count.toString();
             if (countdownText) countdownText.innerHTML = `Iniciando em <span id="countdown-secs">${count}</span>s...`;
 
@@ -657,14 +809,14 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
             countdownInterval = setInterval(() => {
               count--;
               const curSecs = document.getElementById('countdown-secs');
-              if (curSecs) curSecs.textContent = count.toString();
+              if (curSecs) curSecs.textContent = Math.max(0, count).toString();
               if (count <= 0) {
                 clearInterval(countdownInterval);
-                window.location.href = nextHref;
+                advanceToNextLesson();
               }
             }, 1000);
           } else {
-            setTimeout(() => { window.location.href = nextHref; }, 1000);
+            setTimeout(() => { advanceToNextLesson(); }, 2000);
           }
         } else {
           showToast('Parabéns! Você concluiu a última aula deste módulo!', 'success', 4000);
@@ -1810,8 +1962,36 @@ const videoStreamUrl = isVideo ? buildServerStreamUrl(relPath) : (isPdf ? buildS
     justify-content: center;
   }
 
+  .ctrl-btn-autoplay {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .ctrl-btn-autoplay.active {
+    color: var(--accent-cyan);
+    border-color: rgba(var(--accent-primary-rgb), 0.45);
+    background: rgba(var(--accent-primary-rgb), 0.14);
+  }
+
+  .autoplay-pill-label {
+    letter-spacing: 0.03em;
+  }
+
+  @media (max-width: 1024px), (pointer: coarse) {
+    #btn-focus-mode { display: none !important; }
+  }
+
   @media (max-width: 768px) {
     .ctrl-volume-group { display: none !important; }
+    .autoplay-pill-label { display: none; }
     #btn-focus-mode { display: none !important; }
     .top-course-title, .top-sep { display: none !important; }
     .top-lesson-title { font-size: 0.8rem; }

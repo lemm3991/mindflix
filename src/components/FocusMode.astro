@@ -39,7 +39,7 @@
   import { showToast } from '../lib/toast';
 
   function isMobileView(): boolean {
-    return window.innerWidth <= 768;
+    return window.innerWidth <= 1024 || window.matchMedia('(pointer: coarse)').matches;
   }
 
   function toggleFocusMode(forceState?: boolean): boolean {
@@ -134,8 +134,8 @@
 </script>
 
 <style>
-  /* Remove focus mode completely from mobile screens (<= 768px) */
-  @media (max-width: 768px) {
+  /* Remove focus mode completely from mobile/touch screens (<= 1024px) */
+  @media (max-width: 1024px), (pointer: coarse) {
     :global(#btn-focus-mode),
     :global([data-action="toggle-focus"]),
     .focus-backdrop,
