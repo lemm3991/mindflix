@@ -87,15 +87,25 @@ const isLastLessonInModule = Boolean(
           prevLessonHref={prevLessonHref}
           nextLessonHref={nextLessonHref}
           nextLessonTitle={nextLesson?.display_title}
+          courseTitle={course.display_title}
+          moduleTitle={currentModule?.display_title}
+          watchUrl={`/watch/${course.id}/${currentLesson.id}`}
         />
       </div>
 
       <!-- Lesson Metadata and Materials -->
       <div class="lesson-details-section">
+        <nav class="watch-breadcrumb" aria-label="Localização da aula">
+          <a href="/">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="/courses">Catálogo</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb-course">{course.display_title}</span>
+        </nav>
         <div class="lesson-header-row">
           <div class="lesson-info">
             <span class="lesson-module-tag">
-              Módulo {currentModule?.order_index}: {currentModule?.display_title}
+              Módulo {currentModule?.order_index ?? (currentModule as any)?.order ?? 1}: {currentModule?.display_title}
             </span>
             <h1 class="lesson-main-title">{currentLesson.display_title}</h1>
           </div>
@@ -417,6 +427,34 @@ const isLastLessonInModule = Boolean(
 </script>
 
 <style>
+  .watch-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+
+  .watch-breadcrumb a {
+    color: var(--text-secondary);
+    transition: color var(--motion-fast) ease;
+  }
+
+  .watch-breadcrumb a:hover {
+    color: var(--accent-cyan);
+  }
+
+  .breadcrumb-course {
+    color: var(--accent-cyan);
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 42ch;
+  }
+
   .lesson-actions-group {
     display: flex;
     align-items: center;
@@ -789,7 +827,35 @@ const isLastLessonInModule = Boolean(
       align-items: stretch;
       gap: 0.75rem;
     }
-    .lesson-actions-group {
+    .watch-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+
+  .watch-breadcrumb a {
+    color: var(--text-secondary);
+    transition: color var(--motion-fast) ease;
+  }
+
+  .watch-breadcrumb a:hover {
+    color: var(--accent-cyan);
+  }
+
+  .breadcrumb-course {
+    color: var(--accent-cyan);
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 42ch;
+  }
+
+  .lesson-actions-group {
       display: grid !important;
       grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)) !important;
       width: 100% !important;

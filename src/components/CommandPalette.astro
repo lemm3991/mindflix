@@ -1,67 +1,6 @@
 ---
-// CommandPalette.astro - Global Raycast / Linear style Command Palette with Type Filters & AI Transcript RAG Search
-import { getAllCourses } from '../lib/catalog';
-
-const allCourses = getAllCourses();
-
-// Build flat search index of courses, modules, lessons, providers, and tags
-const normStr = (s: string) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-const searchIndex: any[] = [];
-
-allCourses.forEach(c => {
-  const firstLessonId = c.modules[0]?.lessons[0]?.id;
-  const courseSub = `${c.provider} • ${c.lessons_count} aulas`;
-  // Course entry
-  searchIndex.push({
-    type: 'course',
-    title: c.display_title,
-    subtitle: courseSub,
-    normTitle: normStr(c.display_title),
-    normSubtitle: normStr(courseSub),
-    url: '#',
-    courseId: c.id,
-    category: 'Cursos',
-    icon: 'book'
-  });
-
-  // Modules entry
-  c.modules.forEach(m => {
-    const modFirstLessonId = m.lessons[0]?.id || firstLessonId;
-    const modSub = `Módulo em: ${c.display_title}`;
-    searchIndex.push({
-      type: 'module',
-      title: m.display_title,
-      subtitle: modSub,
-      normTitle: normStr(m.display_title),
-      normSubtitle: normStr(modSub),
-      url: modFirstLessonId ? `/watch/${c.id}/${modFirstLessonId}` : `/courses`,
-      courseId: c.id,
-      category: 'Módulos',
-      icon: 'folder'
-    });
-
-    // All lessons in module
-    m.lessons.forEach(l => {
-      const lesSub = `Aula em: ${c.display_title} • ${m.display_title}`;
-      searchIndex.push({
-        type: 'lesson',
-        title: l.display_title,
-        subtitle: lesSub,
-        normTitle: normStr(l.display_title),
-        normSubtitle: normStr(lesSub),
-        url: `/watch/${c.id}/${l.id}`,
-        courseId: c.id,
-        category: 'Aulas',
-        icon: 'play'
-      });
-    });
-  });
-});
-const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c');
+// CommandPalette.astro - Global Raycast / Linear style Command Palette with Lazy Index Loading & AI Transcript RAG Search
 ---
-
-<!-- JSON Payload for safe search index -->
-<script is:inline type="application/json" id="mindflix-search-index-json" set:html={searchIndexJsonSafe}></script>
 
 <div id="cmd-palette-backdrop" class="cmd-palette-backdrop" style="display: none;" aria-hidden="true">
   <div class="cmd-palette-dialog" role="dialog" aria-modal="true" aria-label="Busca Global">
@@ -122,17 +61,25 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
 
 <script is:inline>
   (function() {
+    var searchIndexPromise = null;
     function getLoadedSearchIndex() {
-      try {
-        var el = document.getElementById('mindflix-search-index-json');
-        if (el && el.textContent) {
-          return JSON.parse(el.textContent);
-        }
-      } catch (e) {}
-      return [];
+      if (window.__MINDFLIX_SEARCH_INDEX__ && Array.isArray(window.__MINDFLIX_SEARCH_INDEX__)) {
+        return Promise.resolve(window.__MINDFLIX_SEARCH_INDEX__);
+      }
+      if (!searchIndexPromise) {
+        searchIndexPromise = fetch('/api/search/index.json')
+          .then(function(r) { return r.ok ? r.json() : []; })
+          .then(function(data) {
+            window.__MINDFLIX_SEARCH_INDEX__ = Array.isArray(data) ? data : [];
+            searchIndex = window.__MINDFLIX_SEARCH_INDEX__;
+            return searchIndex;
+          })
+          .catch(function() { return []; });
+      }
+      return searchIndexPromise;
     }
 
-    var searchIndex = [];
+    var searchIndex = window.__MINDFLIX_SEARCH_INDEX__ || [];
     var activeIndex = -1;
     var currentResults = [];
     var currentFilter = 'all'; // 'all' | 'course' | 'module' | 'lesson' | 'ai'
@@ -146,10 +93,6 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
     function openPalette(initialFilter, initialQuery) {
       if (!initialFilter) initialFilter = 'all';
       if (!initialQuery) initialQuery = '';
-
-      if (!searchIndex || searchIndex.length === 0) {
-        searchIndex = getLoadedSearchIndex();
-      }
 
       var bd = document.getElementById('cmd-palette-backdrop');
       var inp = document.getElementById('cmd-palette-input');
@@ -170,7 +113,15 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
       if (initialFilter === 'ai' && initialQuery.trim()) {
         runAiSearch(initialQuery.trim());
       } else {
-        renderResults(inp.value);
+        if (!searchIndex || searchIndex.length === 0) {
+          var rc = document.getElementById('cmd-results-list');
+          if (rc) rc.innerHTML = '<div class="cmd-empty"><p>Carregando catálogo completo...</p></div>';
+          getLoadedSearchIndex().then(function() {
+            renderResults(inp.value);
+          });
+        } else {
+          renderResults(inp.value);
+        }
       }
 
       setTimeout(function() {
@@ -239,7 +190,7 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
       resultsContainer.innerHTML = '<div class="cmd-ai-welcome">' +
         '<div class="ai-welcome-glow">✦</div>' +
         '<h3>Busca Inteligente por Assunto nas Transcrições</h3>' +
-        '<p>A IA varre as transcrições das mais de 2.400 aulas e artigos do acervo para responder onde o tema é ensinado, citando trechos exatos e marcas de tempo.</p>' +
+        '<p>A IA varre as transcrições das mais de 3.300 aulas e artigos do acervo para responder onde o tema é ensinado, citando trechos exatos e marcas de tempo.</p>' +
         '<div class="ai-suggested-pills">' +
           '<span class="ai-pill-label">Exemplos populares:</span>' +
           '<button type="button" class="ai-sample-pill" data-query="prompt para criar imagem">"prompt para criar imagem"</button>' +
@@ -267,7 +218,7 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
 
       resultsContainer.innerHTML = '<div class="cmd-ai-loading">' +
         '<div class="ai-pulse-orb"></div>' +
-        '<h4 class="ai-loading-title">Analisando mais de 2.400 transcrições do acervo...</h4>' +
+        '<h4 class="ai-loading-title">Analisando mais de 3.300 transcrições do acervo...</h4>' +
         '<p class="ai-loading-desc">Cruzando aulas, trechos comentados e sintetizando os melhores pontos de estudo para "' + query + '"</p>' +
       '</div>';
 
@@ -389,7 +340,11 @@ const searchIndexJsonSafe = JSON.stringify(searchIndex).replace(/</g, '\\u003c')
       var resultsContainer = document.getElementById('cmd-results-list');
       if (!resultsContainer) return;
       if (!searchIndex || searchIndex.length === 0) {
-        searchIndex = getLoadedSearchIndex();
+        resultsContainer.innerHTML = '<div class="cmd-empty"><p>Carregando catálogo completo...</p></div>';
+        getLoadedSearchIndex().then(function(data) {
+          if (data && data.length > 0) renderResults(query);
+        });
+        return;
       }
 
       var q = norm(query);

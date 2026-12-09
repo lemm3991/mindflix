@@ -12,15 +12,16 @@ interface Props {
   categoryId?: string;
   eagerCount?: number;
   limit?: number;
+  deferRender?: boolean;
 }
 
-const { title, courses, viewAllHref, icon, categoryId, eagerCount = 0, limit = 16 } = Astro.props;
+const { title, courses, viewAllHref, icon, categoryId, eagerCount = 0, limit = 16, deferRender = true } = Astro.props;
 const displayCourses = limit > 0 ? courses.slice(0, limit) : courses;
 const rowId = `row-${title.toLowerCase().replace(/[^\w]/g, '-')}`;
 ---
 
 {courses.length > 0 && (
-  <section class="course-row-section" data-row-id={rowId} data-category-id={categoryId}>
+  <section class={`course-row-section ${deferRender ? 'deferred-row' : ''}`} data-row-id={rowId} data-category-id={categoryId}>
     <div class="row-header">
       <div class="title-group">
         <h2 class="row-title">{title}</h2>
@@ -219,6 +220,11 @@ const rowId = `row-${title.toLowerCase().replace(/[^\w]/g, '-')}`;
   .course-row-section {
     margin-bottom: 2.25rem;
     position: relative;
+  }
+
+  .course-row-section.deferred-row {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 340px;
   }
 
   .row-header {

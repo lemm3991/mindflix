@@ -13,6 +13,67 @@ function getLoadedCourses(): any[] {
 }
 
 let allCourses = getLoadedCourses();
+const fullCourseCache = new Map<string, any>();
+
+function renderModulesAccordion(course: any, modulesList: HTMLElement | null) {
+  if (!modulesList) return;
+  modulesList.innerHTML = '';
+  const allLocalProg = getAllLocalProgress();
+
+  (course.modules || []).forEach((mod: any, modIdx: number) => {
+    const modCard = document.createElement('div');
+    modCard.className = `modal-module-card ${modIdx === 0 ? 'open' : ''}`;
+
+    const completedLessonsInMod = mod.lessons?.filter((l: any) => allLocalProg[l.id]?.completed).length || 0;
+
+    modCard.innerHTML = `
+      <div class="modal-module-header">
+        <div class="modal-module-title-group">
+          <span class="modal-module-num">${modIdx + 1}</span>
+          <h4 class="modal-module-title">${mod.display_title}</h4>
+        </div>
+        <div class="modal-module-right">
+          <span class="modal-module-count">${completedLessonsInMod > 0 ? `${completedLessonsInMod}/` : ''}${mod.lessons?.length || 0} aulas</span>
+          <svg class="modal-module-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+      </div>
+      <div class="modal-lessons-list">
+        ${(mod.lessons || []).map((lesson: any) => {
+          const isCompleted = Boolean(allLocalProg[lesson.id]?.completed);
+          const lessonUrl = `/watch/${course.id}/${lesson.id}`;
+          return `
+            <a href="${lessonUrl}" class="modal-lesson-item ${isCompleted ? 'completed' : ''}">
+              <div class="modal-lesson-left">
+                <svg class="modal-lesson-icon" width="16" height="16" viewBox="0 0 24 24" fill="${isCompleted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
+                  ${isCompleted 
+                    ? '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline>'
+                    : '<polygon points="5 3 19 12 5 21 5 3"></polygon>'
+                  }
+                </svg>
+                <span class="modal-lesson-title">${lesson.display_title}</span>
+              </div>
+              <div class="modal-lesson-right">
+                ${lesson.duration_formatted ? `<span class="modal-lesson-duration">${lesson.duration_formatted}</span>` : ''}
+                <svg class="modal-lesson-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+            </a>
+          `;
+        }).join('')}
+      </div>
+    `;
+
+    const header = modCard.querySelector('.modal-module-header');
+    header?.addEventListener('click', () => {
+      modCard.classList.toggle('open');
+    });
+
+    modulesList.appendChild(modCard);
+  });
+}
 
 function getModalEls() {
   return {
@@ -109,20 +170,20 @@ export function openModal(courseId: string) {
     if (els.progressCard) els.progressCard.style.display = 'none';
   }
 
-  // Smart Next/Resume Lesson
-  const nextWatch = getNextLessonToWatch(course);
-  if (els.playBtn) {
-    els.playBtn.href = nextWatch.watchUrl;
-  }
-  if (els.playBtnText) {
-    els.playBtnText.textContent = nextWatch.label;
-  }
-  if (els.nextLessonHint) {
-    if (nextWatch.isResume && nextWatch.lesson) {
-      els.nextLessonHint.textContent = `Próximo: ${nextWatch.lesson.display_title}`;
-    } else {
-      els.nextLessonHint.textContent = '';
+  // Initial quick link while full course modules are loaded/cached
+  const cachedFull = fullCourseCache.get(course.id);
+  const effectiveCourse = cachedFull || course;
+  if (effectiveCourse.modules?.length) {
+    const nextWatch = getNextLessonToWatch(effectiveCourse);
+    if (els.playBtn) els.playBtn.href = nextWatch.watchUrl;
+    if (els.playBtnText) els.playBtnText.textContent = nextWatch.label;
+    if (els.nextLessonHint) {
+      els.nextLessonHint.textContent = (nextWatch.isResume && nextWatch.lesson) ? `Próximo: ${nextWatch.lesson.display_title}` : '';
     }
+  } else {
+    if (els.playBtn) els.playBtn.href = course.firstLessonId ? `/watch/${course.id}/${course.firstLessonId}` : '/courses';
+    if (els.playBtnText) els.playBtnText.textContent = stats.completedCount > 0 ? 'Continuar Assistindo' : 'Assistir Agora';
+    if (els.nextLessonHint) els.nextLessonHint.textContent = '';
   }
 
   // 5. Favorite button state
@@ -137,65 +198,31 @@ export function openModal(courseId: string) {
     }
   }
 
-  // 6. Populate Curriculum Modules & Lessons
+  // 6. Populate Curriculum Modules & Lessons (cached or lazy-fetched)
   if (els.modulesList) {
-    els.modulesList.innerHTML = '';
-    const allLocalProg = getAllLocalProgress();
-
-    course.modules?.forEach((mod, modIdx) => {
-      const modCard = document.createElement('div');
-      modCard.className = `modal-module-card ${modIdx === 0 ? 'open' : ''}`;
-
-      const completedLessonsInMod = mod.lessons?.filter(l => allLocalProg[l.id]?.completed).length || 0;
-
-      modCard.innerHTML = `
-        <div class="modal-module-header">
-          <div class="modal-module-title-group">
-            <span class="modal-module-num">${modIdx + 1}</span>
-            <h4 class="modal-module-title">${mod.display_title}</h4>
-          </div>
-          <div class="modal-module-right">
-            <span class="modal-module-count">${completedLessonsInMod > 0 ? `${completedLessonsInMod}/` : ''}${mod.lessons?.length || 0} aulas</span>
-            <svg class="modal-module-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </div>
-        </div>
-        <div class="modal-lessons-list">
-          ${(mod.lessons || []).map(lesson => {
-            const isCompleted = Boolean(allLocalProg[lesson.id]?.completed);
-            const lessonUrl = `/watch/${course.id}/${lesson.id}`;
-            return `
-              <a href="${lessonUrl}" class="modal-lesson-item ${isCompleted ? 'completed' : ''}">
-                <div class="modal-lesson-left">
-                  <svg class="modal-lesson-icon" width="16" height="16" viewBox="0 0 24 24" fill="${isCompleted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
-                    ${isCompleted 
-                      ? '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline>'
-                      : '<polygon points="5 3 19 12 5 21 5 3"></polygon>'
-                    }
-                  </svg>
-                  <span class="modal-lesson-title">${lesson.display_title}</span>
-                </div>
-                <div class="modal-lesson-right">
-                  ${lesson.duration_formatted ? `<span class="modal-lesson-duration">${lesson.duration_formatted}</span>` : ''}
-                  <svg class="modal-lesson-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </a>
-            `;
-          }).join('')}
-        </div>
-      `;
-
-      // Toggle module accordion
-      const header = modCard.querySelector('.modal-module-header');
-      header?.addEventListener('click', () => {
-        modCard.classList.toggle('open');
-      });
-
-      els.modulesList.appendChild(modCard);
-    });
+    if (effectiveCourse.modules && Array.isArray(effectiveCourse.modules)) {
+      renderModulesAccordion(effectiveCourse, els.modulesList);
+    } else {
+      els.modulesList.innerHTML = `<div style="padding: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.875rem;">Carregando grade completa de aulas...</div>`;
+      fetch(`/api/course/${encodeURIComponent(course.id)}.json`)
+        .then(r => r.ok ? r.json() : null)
+        .then(fullCourse => {
+          if (!fullCourse || activeCourseId !== course.id) return;
+          fullCourseCache.set(course.id, fullCourse);
+          const nextWatch = getNextLessonToWatch(fullCourse);
+          if (els.playBtn) els.playBtn.href = nextWatch.watchUrl;
+          if (els.playBtnText) els.playBtnText.textContent = nextWatch.label;
+          if (els.nextLessonHint) {
+            els.nextLessonHint.textContent = (nextWatch.isResume && nextWatch.lesson) ? `Próximo: ${nextWatch.lesson.display_title}` : '';
+          }
+          renderModulesAccordion(fullCourse, els.modulesList);
+        })
+        .catch(() => {
+          if (els.modulesList && activeCourseId === course.id) {
+            els.modulesList.innerHTML = `<div style="padding: 1.5rem; text-align: center; color: var(--text-muted);">Não foi possível carregar os módulos agora. Clique em Assistir Agora para abrir o curso.</div>`;
+          }
+        });
+    }
   }
 
   // 7. Open modal and lock scroll

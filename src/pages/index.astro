@@ -18,37 +18,35 @@ const hashtagCourses = allCourses.filter(c => !isComecePorAqui(c) && !isProjectC
 const diversosCourses = allCourses.filter(c => !isComecePorAqui(c) && !isProjectCourse(c) && getCourseSourceId(c) === 'outros');
 
 // Course slices by the 10 new official categories
-const iaCourses = getCoursesByCategory('ia-llms');
-const automacaoCourses = getCoursesByCategory('agentes-automacao');
-const webCourses = getCoursesByCategory('web-apps');
-const pythonCourses = getCoursesByCategory('programacao-python');
-const dadosCourses = getCoursesByCategory('dados-ml');
-const backendCourses = getCoursesByCategory('backend-infra');
-const designCourses = getCoursesByCategory('design-artes');
-const carreiraCourses = getCoursesByCategory('carreira-pessoal');
-const saudeCourses = getCoursesByCategory('saude-bem-estar');
-const negociosCourses = getCoursesByCategory('negocios-financas');
-
-// Recommended path courses (Section 65: "Próximo da sua Trilha")
-const nextInPathCourses = allCourses.filter(c => 
-  !isComecePorAqui(c) && !isProjectCourse(c) &&
-  (c.categories.includes('ia-llms') || c.categories.includes('agentes-automacao') || c.categories.includes('web-apps'))
-).slice(0, 8);
+const categorySections = [
+  { id: 'ia-llms', shortLabel: 'IA & LLMs', title: 'IA Generativa e LLMs', courses: getCoursesByCategory('ia-llms') },
+  { id: 'agentes-automacao', shortLabel: 'Agentes', title: 'Agentes e Automação', courses: getCoursesByCategory('agentes-automacao') },
+  { id: 'web-apps', shortLabel: 'Web & Apps', title: 'Desenvolvimento Web e Apps', courses: getCoursesByCategory('web-apps') },
+  { id: 'programacao-python', shortLabel: 'Python', title: 'Programação e Python', courses: getCoursesByCategory('programacao-python') },
+  { id: 'dados-ml', shortLabel: 'Dados & ML', title: 'Dados, BI e Machine Learning', courses: getCoursesByCategory('dados-ml') },
+  { id: 'backend-infra', shortLabel: 'Backend', title: 'Backend, Bancos de Dados e Infraestrutura', courses: getCoursesByCategory('backend-infra') },
+  { id: 'design-artes', shortLabel: 'Design', title: 'Design, Audiovisual e Artes', courses: getCoursesByCategory('design-artes') },
+  { id: 'carreira-pessoal', shortLabel: 'Carreira', title: 'Carreira, Comunicação e Desenvolvimento Pessoal', courses: getCoursesByCategory('carreira-pessoal') },
+  { id: 'saude-bem-estar', shortLabel: 'Saúde', title: 'Saúde, Alimentação e Bem-Estar', courses: getCoursesByCategory('saude-bem-estar') },
+  { id: 'negocios-financas', shortLabel: 'Finanças', title: 'Negócios e Mercado Financeiro', courses: getCoursesByCategory('negocios-financas') }
+].filter(sec => sec.courses.length > 0);
 ---
 
 <Layout title="Mindflix — Biblioteca Pessoal de Cursos">
   <!-- Multi-featured Editorial Rotating Hero -->
   <HeroCourse />
 
+  <!-- Faixa de Retomada: Continuar Assistindo a Última Aula -->
+  <ContinueWatchingBanner />
+
   <!-- Compact Platform Channels Strip (AI LAB, Asimov, Hashtag, Diversos) -->
   <section class="source-spotlight-section">
     <div class="container">
       <div class="spotlight-header-compact">
         <div class="spotlight-title-group">
-          <span class="spotlight-badge-compact">Plataformas</span>
-          <h2 class="spotlight-title-compact">Explorar por Formação</h2>
+          <h2 class="spotlight-title-compact">Escolas & Provedores</h2>
         </div>
-        <span class="spotlight-sub-compact">Acesse o catálogo completo de cada provedor</span>
+        <a href="/courses" class="view-all-link">Ver catálogo completo ({allCourses.length}) →</a>
       </div>
 
       <div class="source-spotlight-grid">
@@ -150,25 +148,10 @@ const nextInPathCourses = allCourses.filter(c =>
     </div>
   </section>
 
-    <!-- Faixa de Retomada: Continuar Assistindo a Última Aula -->
-  <ContinueWatchingBanner />
-
-<!-- Formações Oficiais & Trilhas de Aprendizado Asimov -->
+  <!-- Formações Oficiais & Trilhas de Aprendizado -->
   <TrilhasRow />
 
   <div class="container home-rows-container">
-    <!-- Dynamic Priority Row: Continue Estudando (1-click resume) -->
-    <div id="continue-studying-section" class="dynamic-row" style="display: none;">
-      <div class="dynamic-row-header">
-        <div class="title-with-badge">
-          <h2 class="row-title">Continuar Estudando</h2>
-          <span class="badge badge-cyan">Retomar em 1 Clique</span>
-        </div>
-        <span class="row-subtitle">Suas aulas recentes em andamento</span>
-      </div>
-      <div class="dynamic-grid" id="continue-studying-grid"></div>
-    </div>
-
     <!-- Dynamic "Minha Lista" Row -->
     <div id="my-list-section" class="dynamic-row" style="display: none;">
       <div class="dynamic-row-header">
@@ -178,106 +161,45 @@ const nextInPathCourses = allCourses.filter(c =>
       <div class="dynamic-grid" id="my-list-grid"></div>
     </div>
 
-    <!-- Próximo da sua Trilha (Section 65) -->
-    <CourseRow
-      title="Próximo da sua Trilha — Especialização em IA & NoCode"
-      courses={nextInPathCourses}
-      viewAllHref="/courses?category=ia-llms"
-      categoryId="ia-llms,agentes-automacao,web-apps"
-      eagerCount={4}
-    />
+    <!-- Dynamic Priority Row: Outros Cursos em Andamento -->
+    <div id="continue-studying-section" class="dynamic-row" style="display: none;">
+      <div class="dynamic-row-header">
+        <div class="title-with-badge">
+          <h2 class="row-title">Em Andamento</h2>
+        </div>
+        <span class="row-subtitle">Retome outros cursos iniciados</span>
+      </div>
+      <div class="dynamic-grid" id="continue-studying-grid"></div>
+    </div>
+
+    <!-- Category Quick Filter Bar -->
+    <section class="home-category-bar" aria-label="Filtrar áreas na página inicial">
+      <div class="category-bar-head">
+        <h2 class="category-bar-title">Explorar por Área</h2>
+        <span class="category-bar-hint">Selecione um tema para filtrar ou navegue pelas coleções abaixo</span>
+      </div>
+      <div class="category-pills-scroll" id="home-category-pills">
+        <button type="button" class="cat-pill-btn active" data-cat-filter="all">Todas as Áreas</button>
+        {categorySections.map(sec => (
+          <button type="button" class="cat-pill-btn" data-cat-filter={sec.id}>
+            <span>{sec.shortLabel}</span>
+            <span class="cat-pill-count">{sec.courses.length}</span>
+          </button>
+        ))}
+      </div>
+    </section>
 
     <!-- Categorized Streaming Carousels (10 Official Categories) -->
-    {iaCourses.length > 0 && (
+    {categorySections.map((sec, idx) => (
       <CourseRow
-        title="IA Generativa e LLMs"
-        courses={iaCourses}
-        viewAllHref="/courses?category=ia-llms"
-        categoryId="ia-llms"
-        eagerCount={2}
+        title={sec.title}
+        courses={sec.courses}
+        viewAllHref={`/courses?category=${sec.id}`}
+        categoryId={sec.id}
+        eagerCount={idx === 0 ? 4 : 0}
+        deferRender={idx > 0}
       />
-    )}
-
-    {automacaoCourses.length > 0 && (
-      <CourseRow
-        title="Agentes e Automação"
-        courses={automacaoCourses}
-        viewAllHref="/courses?category=agentes-automacao"
-        categoryId="agentes-automacao"
-      />
-    )}
-
-    {webCourses.length > 0 && (
-      <CourseRow
-        title="Desenvolvimento Web e Apps"
-        courses={webCourses}
-        viewAllHref="/courses?category=web-apps"
-        categoryId="web-apps"
-      />
-    )}
-
-    {pythonCourses.length > 0 && (
-      <CourseRow
-        title="Programação e Python"
-        courses={pythonCourses}
-        viewAllHref="/courses?category=programacao-python"
-        categoryId="programacao-python"
-      />
-    )}
-
-    {dadosCourses.length > 0 && (
-      <CourseRow
-        title="Dados, BI e Machine Learning"
-        courses={dadosCourses}
-        viewAllHref="/courses?category=dados-ml"
-        categoryId="dados-ml"
-      />
-    )}
-
-    {backendCourses.length > 0 && (
-      <CourseRow
-        title="Backend, Bancos de Dados e Infraestrutura"
-        courses={backendCourses}
-        viewAllHref="/courses?category=backend-infra"
-        categoryId="backend-infra"
-      />
-    )}
-
-    {designCourses.length > 0 && (
-      <CourseRow
-        title="Design, Audiovisual e Artes"
-        courses={designCourses}
-        viewAllHref="/courses?category=design-artes"
-        categoryId="design-artes"
-      />
-    )}
-
-    {carreiraCourses.length > 0 && (
-      <CourseRow
-        title="Carreira, Comunicação e Desenvolvimento Pessoal"
-        courses={carreiraCourses}
-        viewAllHref="/courses?category=carreira-pessoal"
-        categoryId="carreira-pessoal"
-      />
-    )}
-
-    {saudeCourses.length > 0 && (
-      <CourseRow
-        title="Saúde, Alimentação e Bem-Estar"
-        courses={saudeCourses}
-        viewAllHref="/courses?category=saude-bem-estar"
-        categoryId="saude-bem-estar"
-      />
-    )}
-
-    {negociosCourses.length > 0 && (
-      <CourseRow
-        title="Negócios e Mercado Financeiro"
-        courses={negociosCourses}
-        viewAllHref="/courses?category=negocios-financas"
-        categoryId="negocios-financas"
-      />
-    )}
+    ))}
   </div>
 </Layout>
 
@@ -293,18 +215,35 @@ const nextInPathCourses = allCourses.filter(c =>
     window.history.replaceState({}, '', newUrl);
   }
 
+  let selectedQuickCat = 'all';
+
+  function bindHomeCategoryPills() {
+    const container = document.getElementById('home-category-pills');
+    if (!container || container.dataset.bound === 'true') return;
+    container.dataset.bound = 'true';
+    container.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.cat-pill-btn');
+      if (!btn) return;
+      selectedQuickCat = btn.getAttribute('data-cat-filter') || 'all';
+      container.querySelectorAll('.cat-pill-btn').forEach(b => b.classList.toggle('active', b === btn));
+      updateHomeVisibility();
+    });
+  }
+
   function updateHomeVisibility() {
+    bindHomeCategoryPills();
     const prefs = getUserPreferences();
     const selectedCategories = (prefs.selected_categories || []).map((s: string) => s.trim()).filter(Boolean);
     const activeSource = getActiveSource();
 
-    // 1. Filtrar as fileiras de cursos por categoria e verificar se têm conteúdo visível
+    // 1. Filtrar as fileiras de cursos por categoria (preferências + pill ativo) e fonte ativa
     const courseRows = document.querySelectorAll<HTMLElement>('.course-row-section');
     courseRows.forEach(row => {
       const rowCats = (row.getAttribute('data-category-id') || '').split(',').map(s => s.trim()).filter(Boolean);
-      const matchesCategory = selectedCategories.length === 0 || rowCats.some(c => selectedCategories.includes(c));
+      const matchesPref = selectedCategories.length === 0 || rowCats.some(c => selectedCategories.includes(c));
+      const matchesQuickCat = selectedQuickCat === 'all' || rowCats.includes(selectedQuickCat);
 
-      if (!matchesCategory) {
+      if (!matchesPref || !matchesQuickCat) {
         row.style.display = 'none';
         return;
       }
@@ -371,9 +310,13 @@ const nextInPathCourses = allCourses.filter(c =>
         }
       });
 
-      if (cardsToClone.length > 0) {
+      const bannerWrap = document.getElementById('continue-watching-banner-wrap');
+      const isBannerShown = Boolean(bannerWrap && bannerWrap.style.display !== 'none');
+      const displayList = isBannerShown ? cardsToClone.slice(1, 5) : cardsToClone.slice(0, 4);
+
+      if (displayList.length > 0) {
         continueSection.style.display = 'block';
-        cardsToClone.slice(0, 4).forEach(card => continueGrid.appendChild(card));
+        displayList.forEach(card => continueGrid.appendChild(card));
       } else {
         continueSection.style.display = 'none';
       }
@@ -468,6 +411,90 @@ const nextInPathCourses = allCourses.filter(c =>
 </script>
 
 <style>
+  /* Category Quick Filter Bar */
+  .home-category-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.75rem 0 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .category-bar-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .category-bar-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+  }
+
+  .category-bar-hint {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+  }
+
+  .category-pills-scroll {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    scrollbar-width: none;
+  }
+
+  .category-pills-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cat-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--motion-fast) ease, border-color var(--motion-fast) ease, color var(--motion-fast) ease;
+  }
+
+  .cat-pill-btn:hover {
+    background: rgba(255, 255, 255, 0.09);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+
+  .cat-pill-btn.active {
+    background: rgba(var(--accent-primary-rgb), 0.14);
+    border-color: rgba(var(--accent-primary-rgb), 0.45);
+    color: var(--accent-cyan);
+  }
+
+  .cat-pill-count {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.05rem 0.4rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--text-muted);
+  }
+
+  .cat-pill-btn.active .cat-pill-count {
+    background: rgba(var(--accent-primary-rgb), 0.22);
+    color: var(--accent-cyan);
+  }
+
   /* Compact Source Platforms Strip Section */
   .source-spotlight-section {
     padding: 1.5rem 0 1rem;
@@ -547,13 +574,13 @@ const nextInPathCourses = allCourses.filter(c =>
     height: 80px;
     border-radius: 50%;
     filter: blur(35px);
-    opacity: 0.12;
+    opacity: 0.05;
     pointer-events: none;
     transition: opacity var(--motion-fast) ease;
   }
 
   .source-spotlight-card:hover .spotlight-card-glow {
-    opacity: 0.35;
+    opacity: 0.22;
   }
 
   /* Specific Card Themes */

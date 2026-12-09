@@ -1,7 +1,6 @@
 ---
 // courses.astro - Catálogo Geral de Cursos e Trilhas com Active Filter Chips e Suporte às Fontes de Estudo
 import Layout from '../layouts/Layout.astro';
-import HeroCourse from '../components/HeroCourse.astro';
 import CourseCard from '../components/CourseCard.astro';
 import TrilhaCard from '../components/TrilhaCard.astro';
 import SearchBar from '../components/SearchBar.astro';
@@ -18,8 +17,6 @@ const providers = getAllProviders();
 ---
 
 <Layout title="Catálogo Completo — Mindflix" description="Explore todos os cursos e trilhas de formação disponíveis na sua biblioteca pessoal com filtros avançados e busca em tempo real.">
-  <HeroCourse />
-
   <div class="container catalog-page-container">
     <header class="catalog-header">
       <h1 class="catalog-title">Catálogo de Cursos & Trilhas</h1>
@@ -39,7 +36,7 @@ const providers = getAllProviders();
 
     <!-- Course & Trilha Grid -->
     <div class="courses-grid" id="catalog-grid">
-      {courses.slice(0, 36).map((course, idx) => {
+      {courses.map((course, idx) => {
         const corpus = [
           course.display_title,
           course.provider,
@@ -51,6 +48,8 @@ const providers = getAllProviders();
           <div
             class="course-grid-item"
             data-type="course"
+            data-order={idx}
+            data-lessons-count={course.lessons_count || 0}
             data-title={course.display_title.toLowerCase()}
             data-provider={course.provider}
             data-categories={course.categories.join(',')}
@@ -61,14 +60,14 @@ const providers = getAllProviders();
           >
             <CourseCard 
               course={course} 
-              loading={idx < 4 ? 'eager' : 'lazy'}
-              fetchpriority={idx < 2 ? 'high' : 'auto'}
+              loading={idx < 8 ? 'eager' : 'lazy'}
+              fetchpriority={idx < 4 ? 'high' : 'auto'}
             />
           </div>
         );
       })}
 
-      {trilhas.map((trilha) => {
+      {trilhas.map((trilha, tIdx) => {
         const corpus = [
           trilha.title,
           trilha.provider,
@@ -79,6 +78,8 @@ const providers = getAllProviders();
           <div
             class="course-grid-item"
             data-type="trilha"
+            data-order={courses.length + tIdx}
+            data-lessons-count={trilha.total_lessons_count || 0}
             data-title={trilha.title.toLowerCase()}
             data-provider={trilha.provider}
             data-categories={`trilha,${(trilha.categories || []).join(',')}`}
@@ -229,17 +230,17 @@ const providers = getAllProviders();
       const matchesProvider = !selectedProvider || provider === selectedProvider;
 
       let matchesStatus = true;
+      const lessonsCount = parseInt(item.getAttribute('data-lessons-count') || '0', 10) || 1;
+      const courseStats = itemType === 'course' ? getCourseCompletionStats(courseId, lessonsCount) : { percentage: 0 };
       if (selectedStatus) {
         if (itemType === 'course') {
-          const stats = getCourseCompletionStats(courseId, 100);
           const isFav = isCourseFavorite(courseId);
 
-          if (selectedStatus === 'not_started') matchesStatus = stats.percentage === 0;
-          else if (selectedStatus === 'in_progress') matchesStatus = stats.percentage > 0 && stats.percentage < 90;
-          else if (selectedStatus === 'completed') matchesStatus = stats.percentage >= 90;
+          if (selectedStatus === 'not_started') matchesStatus = courseStats.percentage === 0;
+          else if (selectedStatus === 'in_progress') matchesStatus = courseStats.percentage > 0 && courseStats.percentage < 90;
+          else if (selectedStatus === 'completed') matchesStatus = courseStats.percentage >= 90;
           else if (selectedStatus === 'favorited') matchesStatus = isFav;
         } else {
-          // Trilha status
           matchesStatus = selectedStatus === 'not_started' || selectedStatus === 'in_progress';
         }
       }
@@ -265,11 +266,25 @@ const providers = getAllProviders();
     const grid = document.getElementById('catalog-grid');
     if (grid) {
       const sorted = [...items].sort((a, b) => {
-        const titleA = a.getAttribute('data-title') || '';
-        const titleB = b.getAttribute('data-title') || '';
-        if (selectedSort === 'az') return titleA.localeCompare(titleB);
-        if (selectedSort === 'za') return titleB.localeCompare(titleA);
-        return 0;
+        if (selectedSort === 'az') {
+          return (a.getAttribute('data-title') || '').localeCompare(b.getAttribute('data-title') || '');
+        }
+        if (selectedSort === 'za') {
+          return (b.getAttribute('data-title') || '').localeCompare(a.getAttribute('data-title') || '');
+        }
+        if (selectedSort === 'lessons_desc') {
+          const lA = parseInt(a.getAttribute('data-lessons-count') || '0', 10);
+          const lB = parseInt(b.getAttribute('data-lessons-count') || '0', 10);
+          return lB - lA;
+        }
+        if (selectedSort === 'progress_desc') {
+          const pA = getCourseCompletionStats(a.getAttribute('data-course-id') || '', parseInt(a.getAttribute('data-lessons-count') || '1', 10)).percentage;
+          const pB = getCourseCompletionStats(b.getAttribute('data-course-id') || '', parseInt(b.getAttribute('data-lessons-count') || '1', 10)).percentage;
+          return pB - pA;
+        }
+        const oA = parseInt(a.getAttribute('data-order') || '0', 10);
+        const oB = parseInt(b.getAttribute('data-order') || '0', 10);
+        return oA - oB;
       });
       sorted.forEach(el => grid.appendChild(el));
     }
@@ -411,5 +426,10 @@ const providers = getAllProviders();
   .course-grid-item {
     perspective: 1000px;
     height: 100%;
+  }
+
+  .course-grid-item:nth-child(n+13) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 250px;
   }
 </style>

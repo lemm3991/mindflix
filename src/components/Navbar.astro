@@ -9,11 +9,12 @@ interface Props {
 const { currentPath = '/' } = Astro.props;
 
 const navItems = [
-  { label: 'Cursos', href: '/courses' },
+  { label: 'Início', href: '/' },
+  { label: 'Catálogo', href: '/courses' },
   { label: 'Minha Lista', href: '/my-list' },
-  { label: 'Minhas Anotações', href: '/anotacoes' },
+  { label: 'Anotações', href: '/anotacoes' },
   { label: 'Biblioteca', href: '/library', adminOnly: true },
-  { label: 'Segurança & IPS', href: '/security-monitor', adminOnly: true },
+  { label: 'Segurança', href: '/security-monitor', adminOnly: true },
 ];
 ---
 
@@ -30,16 +31,20 @@ const navItems = [
       </a>
 
       <nav class="nav-links" aria-label="Menu Principal">
-        {navItems.map(item => (
-          <a
-            href={item.href}
-            class={`nav-link ${currentPath === item.href ? 'active' : ''} ${item.adminOnly ? 'admin-only-link' : ''}`}
-            data-admin-only={item.adminOnly ? 'true' : 'false'}
-            style={item.adminOnly ? 'display: none;' : ''}
-          >
-            {item.label}
-          </a>
-        ))}
+        {navItems.map(item => {
+          const isActive = item.href === '/' ? currentPath === '/' : (currentPath === item.href || currentPath.startsWith(item.href));
+          return (
+            <a
+              href={item.href}
+              aria-current={isActive ? 'page' : undefined}
+              class={`nav-link ${isActive ? 'active' : ''} ${item.adminOnly ? 'admin-only-link' : ''}`}
+              data-admin-only={item.adminOnly ? 'true' : 'false'}
+              style={item.adminOnly ? 'display: none;' : ''}
+            >
+              {item.label}
+            </a>
+          );
+        })}
       </nav>
     </div>
 
@@ -56,6 +61,7 @@ const navItems = [
           title="Clique para selecionar a Fonte de Estudo"
         >
           <span class="source-pill-dot dot-all" id="single-source-dot"></span>
+          <span class="source-pill-prefix" style="color: var(--text-muted); font-weight: 500; font-size: 0.78rem;">Fonte:</span>
           <span class="source-pill-label" id="single-source-label">Todas</span>
           <svg class="source-dropdown-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <polyline points="6 9 12 15 18 9"></polyline>
@@ -438,10 +444,13 @@ const navItems = [
     const links = document.querySelectorAll<HTMLAnchorElement>('.nav-link, .drawer-nav-link');
     links.forEach(link => {
       const href = link.getAttribute('href');
-      if (href === currentPath || (href && href !== '/' && currentPath.startsWith(href))) {
+      const isMatch = href === '/' ? currentPath === '/' : (Boolean(href) && (currentPath === href || currentPath.startsWith(href + '/')));
+      if (isMatch) {
         link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
       } else {
         link.classList.remove('active');
+        link.removeAttribute('aria-current');
       }
     });
 
@@ -576,9 +585,9 @@ const navItems = [
       setActiveSource(subsource);
       updateActiveSourceUI(subsource);
 
-      if (window.location.pathname.startsWith('/source/') || window.location.pathname === '/' || window.location.pathname === '/courses') {
+      if (window.location.pathname.startsWith('/source/')) {
         if (subsource === 'all') {
-          window.location.href = '/courses';
+          window.location.href = '/';
         } else {
           window.location.href = `/source/${subsource}`;
         }
@@ -735,12 +744,14 @@ const navItems = [
     color: #ffffff;
   }
 
-  .nav-link.active {
+  .nav-link.active,
+  .nav-link[aria-current="page"] {
     color: #ffffff;
     font-weight: 600;
   }
 
-  .nav-link.active::after {
+  .nav-link.active::after,
+  .nav-link[aria-current="page"]::after {
     content: '';
     position: absolute;
     bottom: -4px;

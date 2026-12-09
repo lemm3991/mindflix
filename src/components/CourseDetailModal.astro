@@ -2,7 +2,18 @@
 // CourseDetailModal.astro - Glassmorphism Course Detail Modal with Blurred Backdrop & Curriculum Grade
 import { getAllCourses } from '../lib/catalog';
 
-const courses = getAllCourses();
+const courses = getAllCourses().map(c => ({
+  id: c.id,
+  slug: c.slug,
+  display_title: c.display_title,
+  description: c.description,
+  provider: c.provider,
+  cover_image: c.cover_image,
+  modules_count: c.modules_count,
+  lessons_count: c.lessons_count,
+  tags: (c.tags || []).slice(0, 6),
+  firstLessonId: c.modules?.[0]?.lessons?.[0]?.id || ''
+}));
 const coursesJsonSafe = JSON.stringify(courses).replace(/</g, '\\u003c');
 ---
 

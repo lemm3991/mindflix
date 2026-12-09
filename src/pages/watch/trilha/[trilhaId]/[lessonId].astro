@@ -65,6 +65,10 @@ const liveServerUrl = await getPersistedMediaServerUrl();
           prevLessonHref={prevLessonHref}
           nextLessonHref={nextLessonHref}
           nextLessonTitle={nextLessonItem?.lesson.display_title}
+          courseTitle={currentLessonItem.courseTitle}
+          trilhaId={trilha.id}
+          trilhaTitle={trilha.title}
+          watchUrl={`/watch/trilha/${trilha.id}/${currentLesson.id}`}
         />
       </div>
 

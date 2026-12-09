@@ -58,7 +58,7 @@ const totalLessons = sourceCourses.reduce((sum, c) => {
   const modLessons = (c.modules || []).reduce((mSum, m) => mSum + (m.lessons?.length || 0), 0);
   return sum + (c.lessons_count || modLessons || 0);
 }, 0);
-const totalSeconds = sourceCourses.reduce((sum, c) => sum + (c.duration_seconds || 0), 0);
+const totalSeconds = sourceCourses.reduce((sum, c) => sum + (c.total_duration_seconds || (c as any).duration_seconds || 0), 0);
 const totalHours = Math.round(totalSeconds / 3600);
 
 // Featured hero courses specifically for this source
@@ -94,15 +94,16 @@ const categoryRows = Array.from(categoryMap.entries())
   .sort((a, b) => b[1].length - a[1].length);
 
 const categoryLabels: Record<string, string> = {
-  'ia': 'Inteligência Artificial & LLMs',
-  'automacao-agentes': 'Automação & Agentes de IA',
-  'web-vibe-coding': 'Web, Apps & Vibe Coding',
-  'programacao-dev': 'Programação & Engenharia de Software',
-  'backend-infra': 'Backend, Bancos de Dados & Infra',
-  'dados-datascience': 'Ciência de Dados & Dashboards',
-  'python': 'Ecossistema Python Aplicado',
-  'trading': 'Trading & Algoritmos Financeiros',
-  'desenvolvimento-pessoal': 'Desenvolvimento Pessoal & Alta Performance'
+  'ia-llms': 'IA Generativa e LLMs',
+  'agentes-automacao': 'Agentes e Automação',
+  'web-apps': 'Desenvolvimento Web e Apps',
+  'programacao-python': 'Programação e Python',
+  'dados-ml': 'Dados, BI e Machine Learning',
+  'backend-infra': 'Backend, Bancos de Dados e Infraestrutura',
+  'design-artes': 'Design, Audiovisual e Artes',
+  'carreira-pessoal': 'Carreira, Comunicação e Desenvolvimento Pessoal',
+  'saude-bem-estar': 'Saúde, Alimentação e Bem-Estar',
+  'negocios-financas': 'Negócios e Mercado Financeiro'
 };
 ---
 

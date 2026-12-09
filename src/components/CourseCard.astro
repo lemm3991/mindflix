@@ -47,6 +47,8 @@ const sourceId = getCourseSourceId(course);
           src={course.cover_image} 
           alt={course.display_title} 
           class="card-thumb-img" 
+          width="320"
+          height="180"
           loading={loading} 
           fetchpriority={fetchpriority}
           decoding={loading === 'eager' ? 'sync' : 'async'} 
@@ -87,7 +89,6 @@ const sourceId = getCourseSourceId(course);
             <polygon points="6 4 20 12 6 20 6 4"></polygon>
           </svg>
         </div>
-        <span class="hover-info-hint">Ver Detalhes & Grade</span>
       </div>
 
       <!-- Subtle Progress Bar (active if started) -->
@@ -143,9 +144,9 @@ const sourceId = getCourseSourceId(course);
 
   .course-card.clean-card:hover .card-thumb-frame,
   .course-card.clean-card:focus-visible .card-thumb-frame {
-    border-color: rgba(0, 242, 254, 0.5);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 20px rgba(0, 242, 254, 0.22);
-    transform: translateY(-4px) scale(1.02);
+    border-color: rgba(0, 242, 254, 0.42);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5), 0 0 12px rgba(0, 242, 254, 0.14);
+    transform: translateY(-3px);
   }
 
   .card-thumb-img {
